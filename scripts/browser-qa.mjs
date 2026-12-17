@@ -6,13 +6,13 @@ import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 
 const root = resolve('dist');
-const prefix = '/Portfolio/';
+const prefix = '/portfolio/';
 const types = { '.html': 'text/html;charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 const server = createServer(async (req, res) => {
   try {
     const path = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
     if (!path.startsWith(prefix)) throw new Error('Invalid base path');
-    const absolute = resolve(root, path.slice(prefix.length) || 'index.html');
+    const absolute = resolve(root, path.slice(prefix.length)+(path.endsWith('/')?'index.html':''));
     if (!absolute.startsWith(root + sep)) throw new Error('Invalid file path');
     const bytes = await readFile(absolute);
     res.writeHead(200, { 'Content-Type': types[extname(absolute)] || 'application/octet-stream' });
@@ -26,7 +26,7 @@ await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 const base = 'http://127.0.0.1:' + server.address().port + prefix;
 const widths = [320, 390, 680, 768, 1024, 1440];
 const collections=JSON.parse(await readFile('src/collections.json','utf8'));
-const pages = ['index', 'about', 'experience', 'work', 'contact', 'creative', ...collections.filter(c=>c.images.length).map(c=>c.id)];
+const pages = ['', 'about/', 'experience/', 'work/', 'work/mealthinker/', 'work/bachelor-thesis/', 'contact/', 'creative/', ...collections.map(c=>'creative/'+c.id+'/')];
 let browser;
 try {
   browser = await chromium.launch({
@@ -41,7 +41,7 @@ try {
         const errors = [];
         page.on('pageerror', e => errors.push(e.message));
         page.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()); });
-        await page.goto(base + name + '.html');
+        await page.goto(base + name);
         await page.evaluate(() => document.fonts.ready);
         const info = await page.evaluate(async () => {
           for (const image of document.images) {
@@ -93,22 +93,40 @@ try {
       }
     }
   }
+  const routed = await browser.newContext({viewport:{width:390,height:844}});
+  try {
+    const page=await routed.newPage();
+    await page.goto(base);
+    await page.evaluate(()=>window.__routerTest='same document');
+    await page.getByRole('link',{name:/MealThinker/}).click();
+    await page.waitForURL('**/work/mealthinker/');
+    assert.equal(await page.evaluate(()=>window.__routerTest),'same document');
+    await page.waitForFunction(()=>document.title.includes('MealThinker')&&document.activeElement?.id==='main');
+    assert.match(await page.title(),/MealThinker/);
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'main');
+    await page.goBack();
+    assert.ok(await page.getByRole('heading',{level:1}).isVisible());
+    await page.goto(base+'creative/bookstagram/');
+    await page.reload();
+    assert.ok(await page.getByRole('heading',{name:'Bookstagram',exact:true}).isVisible());
+    console.log('PASS client routing, history, focus, title and deep-link reload');
+  } finally {await routed.close();}
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false });
   try {
     const page = await context.newPage();
-    await page.goto(base + 'index.html');
+    await page.goto(base);
     await page.getByRole('link', { name: /MealThinker/i }).click();
-    assert.ok(page.url().endsWith('work.html#mealthinker'));
-    assert.ok(await page.locator('#mealthinker').isVisible());
+    assert.ok(page.url().endsWith('work/mealthinker/'));
+    assert.ok(await page.getByRole('heading', {name:'MealThinker',exact:true}).isVisible());
     await page.getByRole('link', {name:'Let’s connect'}).click();
-    assert.ok(page.url().endsWith('contact.html'));
+    assert.ok(page.url().endsWith('contact/'));
     assert.equal(await page.getByRole('link', {name:/Send an email/}).getAttribute('href'),'mailto:dorottyaannaszecsko@gmail.com');
     await page.getByRole('link', {name:'My work'}).click();
     await page.getByRole('link', {name:'Explore my collections'}).click();
-    assert.ok(page.url().endsWith('creative.html'));
-    for(const c of collections.filter(c=>c.images.length)){
+    assert.ok(page.url().endsWith('creative/'));
+    for(const c of collections){
       await page.getByRole('link', {name:new RegExp(c.title)}).click();
-      assert.ok(page.url().endsWith(c.id+'.html'));
+      assert.ok(page.url().endsWith('creative/'+c.id+'/'));
       await page.getByRole('link', {name:/Back to creative corner/}).click();
     }
     console.log('PASS: navigation without JavaScript');

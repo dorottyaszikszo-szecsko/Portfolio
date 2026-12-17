@@ -1,4 +1,6 @@
 import {renderToString} from 'react-dom/server';
-import App,{type Page} from './App';
-export {activeCollections} from './App';
-export function render(page:Page){return renderToString(<App page={page}/>);}
+import {StaticRouter} from 'react-router-dom';
+import App from './App';
+import {base,routePages,legacyPages,titles} from './routes';
+export {base,routePages,legacyPages,titles};
+export function render(path:string){return renderToString(<StaticRouter basename={base} location={base.replace(/\/$/,'')+path}><App/></StaticRouter>);}

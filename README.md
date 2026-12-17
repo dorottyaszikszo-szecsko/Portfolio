@@ -1,35 +1,35 @@
 # dorottya. — Portfolio
 
-A responsive React + TypeScript portfolio based on the Figma design. Six static, prerendered pages are available without JavaScript; React hydrates the pages for future interactive features. The design uses DM Sans and Frank Ruhl Libre, self-hosted fonts, and reusable CSS design tokens.
+Responsive React 19 + TypeScript portfolio based on the Figma design. React Router manages browser navigation. Vite builds the app and a React server-rendering script prerenders each route to its own directory, so GitHub Pages supports direct links, refreshes and navigation without JavaScript.
 
 ## Local development
 
 - Node.js 22+ and npm
 - `npm ci`
-- `npm run dev`
-- `npm run build` — type-check, build and prerender each page
-- `npm test` — verify the production output after building
+- `npm run dev` — open the printed /portfolio/ URL
+- `npm run build` — type-check, bundle and prerender each route
+- `npm test` — verify production output
 - `npm run preview` — preview the production build
 
 ## GitHub Pages
 
-The build uses relative asset and page links and is intended for a GitHub Pages repository subpath or custom domain. The `dist/` directory is the deployable artifact. Once the review PR is approved, configure GitHub Pages to use GitHub Actions and add a Pages deployment workflow; do not deploy this review branch directly. Static hosting does not require a separate running backend. A server-backed contact form or other dynamic feature can be added later if needed.
+The default base is lowercase `/portfolio/`. Set `PORTFOLIO_BASE=/` at build time for a custom root domain. The deployable artifact is `dist/`. Legacy .html links remain available. No separate running backend is required for this portfolio; external contact links do not collect personal data.
 
-## Status
+## Pages
 
-Homepage, About, Experience & Education, My Work, Creative Corner and Contact are implemented. Team projects are described through text-only summaries of individual contributions; no team deliverables or family images are included. The header opens Contact, and the footer links directly to LinkedIn.
+Home, About, Experience & Education, My Work, MealThinker, Bachelor’s thesis, Creative Corner, three creative libraries, and Contact. MealThinker describes personal contributions and the team process without publishing unfinished team artifacts. The thesis summary uses only confirmed facts.
 
 ## Creative collections
 
-The creative corner lists three collections. To enable a gallery, place approved original images in `public/assets/` and add entries to the corresponding `images` array in `src/collections.json` with `src` (filename), descriptive `alt` and optional `caption`. The build automatically publishes the gallery and makes its collection card clickable only once it has images. Never add unapproved team or private materials.
+Place approved original images in `public/assets/` and add entries to the relevant `images` array in `src/collections.json` with `src` (filename), descriptive `alt` and optional `caption`. The galleries are already accessible, using a clear empty state until images are available. Never add unapproved team or private materials.
 
 ## Browser accessibility and responsive regression checks
 
-After building, run:
+After building:
 
 ```sh
 npx playwright install chromium
 npm run test:browser
 ```
 
-The browser suite serves the built files beneath `/Portfolio/` to mimic GitHub Pages. It checks all published pages at six widths (320–1440 CSS pixels), images, keyboard order, visible focus, skip links, semantic landmarks, reduced motion, enlarged text, axe WCAG A/AA scans, and navigation with JavaScript disabled. These automated checks do not replace manual assistive-technology testing. An existing compatible Chromium may be supplied via the optional `CHROMIUM_EXECUTABLE` environment variable.
+The browser suite serves the build beneath `/portfolio/`. It verifies six widths (320–1440 CSS pixels), images, keyboard order, visible focus, skip links, semantic landmarks, reduced motion, enlarged text, axe WCAG A/AA scans, React Router navigation, direct reloads and navigation without JavaScript. Automated checks do not replace manual assistive-technology testing. Use `CHROMIUM_EXECUTABLE` for an installed compatible Chromium.

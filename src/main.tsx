@@ -1,10 +1,11 @@
 import {createRoot,hydrateRoot} from 'react-dom/client';
-import App,{type Page} from './App';
+import {BrowserRouter} from 'react-router-dom';
+import App from './App';
+import {base} from './routes';
 import '@fontsource-variable/dm-sans';
 import '@fontsource-variable/frank-ruhl-libre';
 import './style.css';
 const root=document.getElementById('root');
 if(!root) throw new Error('Missing application root');
-const page=(root.dataset.page||'home') as Page;
-const app=<App page={page}/>;
+const app=<BrowserRouter basename={base}><App/></BrowserRouter>;
 if(root.hasChildNodes()) hydrateRoot(root,app); else createRoot(root).render(app);
