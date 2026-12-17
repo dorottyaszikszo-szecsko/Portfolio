@@ -1,0 +1,23 @@
+[
+  {
+    "id": "everyday-moments",
+    "title": "Everyday moments",
+    "description": "Little snapshots of everyday life, taken on my phone simply because I enjoy capturing memories.",
+    "tone": "green",
+    "images": []
+  },
+  {
+    "id": "bookstagram",
+    "title": "Bookstagram",
+    "description": "Book reviews, visual styling and social content from my little corner of the reading community.",
+    "tone": "pink",
+    "images": []
+  },
+  {
+    "id": "made-by-me",
+    "title": "Made by me",
+    "description": "Digital illustrations and creative experiments in Procreate. A place to play with colour, composition and new ideas.",
+    "tone": "lilac",
+    "images": []
+  }
+]
