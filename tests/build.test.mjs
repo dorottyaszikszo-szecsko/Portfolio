@@ -26,6 +26,8 @@ test('MealThinker independently credits persona and coordination, without team a
  const work=await readFile('dist/work/index.html','utf8');
  assert.match(work,/href="\/portfolio\/work\/mealthinker\//);
  assert.match(work,/Service design · Team project/);
+ assert.doesNotMatch(work,/case study/i);
+ assert.match(work.replace(/<!-- -->/g,''),/Explore MealThinker/);
 });
 test('contact routes and external links are distinct and accurate',async()=>{
  for(const route of routes){
