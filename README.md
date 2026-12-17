@@ -17,7 +17,7 @@ The default base is lowercase `/portfolio/`. Set `PORTFOLIO_BASE=/` at build tim
 
 ## Pages
 
-Home, About, Experience & Education, My Work, MealThinker, Bachelor’s thesis, Creative Corner, three creative libraries, and Contact. MealThinker describes personal contributions and the team process without publishing unfinished team artifacts. The thesis summary uses only confirmed facts.
+Home, About, Experience & Education, My Work, MealThinker, Bachelor’s thesis, Creative Corner, three creative libraries, and Contact. MealThinker describes personal contributions and the team process with three credited screenshots from the portfolio design. The interactive team prototype and source files are not published. The thesis summary uses only confirmed facts.
 
 ## Creative collections
 
