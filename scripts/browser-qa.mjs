@@ -25,7 +25,8 @@ const server = createServer(async (req, res) => {
 await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 const base = 'http://127.0.0.1:' + server.address().port + prefix;
 const widths = [320, 390, 680, 768, 1024, 1440];
-const pages = ['index', 'about', 'experience', 'work'];
+const collections=JSON.parse(await readFile('src/collections.json','utf8'));
+const pages = ['index', 'about', 'experience', 'work', 'contact', 'creative', ...collections.filter(c=>c.images.length).map(c=>c.id)];
 let browser;
 try {
   browser = await chromium.launch({
@@ -99,9 +100,20 @@ try {
     await page.getByRole('link', { name: /MealThinker/i }).click();
     assert.ok(page.url().endsWith('work.html#mealthinker'));
     assert.ok(await page.locator('#mealthinker').isVisible());
+    await page.getByRole('link', {name:'Let’s connect'}).click();
+    assert.ok(page.url().endsWith('contact.html'));
+    assert.equal(await page.getByRole('link', {name:/Send an email/}).getAttribute('href'),'mailto:dorottyaannaszecsko@gmail.com');
+    await page.getByRole('link', {name:'My work'}).click();
+    await page.getByRole('link', {name:'Explore my collections'}).click();
+    assert.ok(page.url().endsWith('creative.html'));
+    for(const c of collections.filter(c=>c.images.length)){
+      await page.getByRole('link', {name:new RegExp(c.title)}).click();
+      assert.ok(page.url().endsWith(c.id+'.html'));
+      await page.getByRole('link', {name:/Back to creative corner/}).click();
+    }
     console.log('PASS: navigation without JavaScript');
   } finally { await context.close(); }
-  console.log('24 responsive page combinations passed, plus 8 axe scans and no-JavaScript navigation.');
+  console.log(6*pages.length+' responsive page combinations passed, plus '+2*pages.length+' axe scans and no-JavaScript navigation.');
 } finally {
   await browser?.close();
   server.close();
