@@ -96,9 +96,9 @@ try {
   try {
     const page = await context.newPage();
     await page.goto(base + 'index.html');
-    await page.getByRole('link', { name: /student lunch discount service/i }).click();
-    assert.ok(page.url().endsWith('work.html#student-lunch'));
-    assert.ok(await page.locator('#student-lunch').isVisible());
+    await page.getByRole('link', { name: /MealThinker/i }).click();
+    assert.ok(page.url().endsWith('work.html#mealthinker'));
+    assert.ok(await page.locator('#mealthinker').isVisible());
     console.log('PASS: navigation without JavaScript');
   } finally { await context.close(); }
   console.log('24 responsive page combinations passed, plus 8 axe scans and no-JavaScript navigation.');
