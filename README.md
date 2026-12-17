@@ -18,3 +18,14 @@ The build uses relative asset and page links and is intended for a GitHub Pages 
 ## Status
 
 Homepage, About and Experience & Education implement the existing Figma layouts. My Work is a temporary project overview until the detailed cases are designed. No personal family images are included. Contact uses the existing LinkedIn profile.
+
+## Browser accessibility and responsive regression checks
+
+After building, run:
+
+```sh
+npx playwright install chromium
+npm run test:browser
+```
+
+The browser suite serves the built files beneath `/Portfolio/` to mimic GitHub Pages. It checks all four pages at six widths (320–1440 CSS pixels), images, keyboard order, visible focus, skip links, semantic landmarks, reduced motion, enlarged text, eight axe WCAG A/AA scans, and navigation with JavaScript disabled. These automated checks do not replace manual assistive-technology testing. An existing compatible Chromium may be supplied via the optional `CHROMIUM_EXECUTABLE` environment variable.

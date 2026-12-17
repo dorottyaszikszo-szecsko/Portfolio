@@ -1,0 +1,108 @@
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { extname, resolve, sep } from 'node:path';
+import { chromium } from 'playwright';
+import AxeBuilder from '@axe-core/playwright';
+
+const root = resolve('dist');
+const prefix = '/Portfolio/';
+const types = { '.html': 'text/html;charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+const server = createServer(async (req, res) => {
+  try {
+    const path = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
+    if (!path.startsWith(prefix)) throw new Error('Invalid base path');
+    const absolute = resolve(root, path.slice(prefix.length) || 'index.html');
+    if (!absolute.startsWith(root + sep)) throw new Error('Invalid file path');
+    const bytes = await readFile(absolute);
+    res.writeHead(200, { 'Content-Type': types[extname(absolute)] || 'application/octet-stream' });
+    res.end(bytes);
+  } catch {
+    res.writeHead(404);
+    res.end('Not found');
+  }
+});
+await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+const base = 'http://127.0.0.1:' + server.address().port + prefix;
+const widths = [320, 390, 680, 768, 1024, 1440];
+const pages = ['index', 'about', 'experience', 'work'];
+let browser;
+try {
+  browser = await chromium.launch({
+    ...(process.env.CHROMIUM_EXECUTABLE ? { executablePath: process.env.CHROMIUM_EXECUTABLE } : {}),
+    ...(process.env.CHROMIUM_ARGS ? { args: JSON.parse(process.env.CHROMIUM_ARGS) } : {})
+  });
+  for (const width of widths) {
+    for (const name of pages) {
+      const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
+      try {
+        const page = await context.newPage();
+        const errors = [];
+        page.on('pageerror', e => errors.push(e.message));
+        page.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()); });
+        await page.goto(base + name + '.html');
+        await page.evaluate(() => document.fonts.ready);
+        const info = await page.evaluate(async () => {
+          for (const image of document.images) {
+            image.loading = 'eager';
+            await image.decode().catch(() => {});
+          }
+          return {
+            scroll: document.documentElement.scrollWidth,
+            client: document.documentElement.clientWidth,
+            broken: [...document.images].filter(image => !image.naturalWidth).map(image => image.src),
+            transition: getComputedStyle(document.querySelector('.project-card') || document.body).transitionDuration
+          };
+        });
+        const label = width + 'px / ' + name;
+        assert.ok(info.scroll <= info.client + 1, label + ': horizontal overflow');
+        assert.deepEqual(info.broken, [], label + ': broken images');
+        assert.deepEqual(errors, [], label + ': browser errors');
+        assert.equal(await page.getByRole('heading', { level: 1 }).count(), 1);
+        for (const role of ['banner', 'navigation', 'main', 'contentinfo']) assert.equal(await page.getByRole(role).count(), 1, label + ': landmark ' + role);
+        assert.equal(info.transition, '0s', label + ': reduced motion');
+        // Compare keyboard order with the visually ordered header actions.
+        const expected = width <= 800
+          ? ['Skip to content', 'dorottya.', 'Let’s connect', 'About', 'My work', 'Experience']
+          : ['Skip to content', 'dorottya.', 'About', 'My work', 'Experience', 'Let’s connect'];
+        for (const text of expected) {
+          await page.keyboard.press('Tab');
+          const focused = await page.evaluate(() => ({
+            text: document.activeElement?.textContent?.trim(),
+            outline: getComputedStyle(document.activeElement).outlineStyle
+          }));
+          assert.equal(focused.text, text, label + ': tab order');
+          assert.notEqual(focused.outline, 'none', label + ': focus visible');
+        }
+        // Activate skip link and verify focus moves to main, not merely scrolling.
+        await page.reload();
+        await page.keyboard.press('Tab');
+        await page.keyboard.press('Enter');
+        assert.equal(await page.evaluate(() => document.activeElement?.id), 'main', label + ': skip link');
+        if (width === 320 || width === 1440) {
+          const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+          assert.deepEqual(axe.violations.map(v => ({ id: v.id, nodes: v.nodes.map(n => n.target) })), [], label + ': axe violations');
+        }
+        await page.addStyleTag({ content: 'html {font-size:200% !important}' });
+        const enlarged = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+        assert.ok(enlarged.scroll <= enlarged.client + 1, label + ': enlarged-text overflow');
+        console.log('PASS', label);
+      } finally {
+        await context.close();
+      }
+    }
+  }
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false });
+  try {
+    const page = await context.newPage();
+    await page.goto(base + 'index.html');
+    await page.getByRole('link', { name: /student lunch discount service/i }).click();
+    assert.ok(page.url().endsWith('work.html#student-lunch'));
+    assert.ok(await page.locator('#student-lunch').isVisible());
+    console.log('PASS: navigation without JavaScript');
+  } finally { await context.close(); }
+  console.log('24 responsive page combinations passed, plus 8 axe scans and no-JavaScript navigation.');
+} finally {
+  await browser?.close();
+  server.close();
+}
