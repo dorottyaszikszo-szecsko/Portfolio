@@ -1,0 +1,10 @@
+import {createRoot,hydrateRoot} from 'react-dom/client';
+import App,{type Page} from './App';
+import '@fontsource-variable/dm-sans';
+import '@fontsource-variable/frank-ruhl-libre';
+import './style.css';
+const root=document.getElementById('root');
+if(!root) throw new Error('Missing application root');
+const page=(root.dataset.page||'home') as Page;
+const app=<App page={page}/>;
+if(root.hasChildNodes()) hydrateRoot(root,app); else createRoot(root).render(app);
