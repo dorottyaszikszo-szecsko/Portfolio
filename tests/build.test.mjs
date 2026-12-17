@@ -19,10 +19,16 @@ for(const route of routes)test((route||'home')+' prerenders and resolves interna
   if(url.hash){const target=await readFile(file,'utf8');assert.ok(target.includes('id="'+decodeURIComponent(url.hash.slice(1))+'"'),value+' has missing target');}
  }
 });
-test('MealThinker independently credits persona and coordination, without team assets',async()=>{
+test('MealThinker independently credits persona and coordination, and shows selected credited team screenshots',async()=>{
  const html=await readFile('dist/work/mealthinker/index.html','utf8');
  for(const phrase of ['informal project management role','facilitated team meetings','both mid-progress reports and the final report','developed collaboratively by Team SHARK','Meet Mikko, 28.','The prototype in action.','What I learned'])assert.ok(html.includes(phrase));
- assert.doesNotMatch(html,/<img\b|<iframe\b|<video\b|figma\.com/);
+ assert.doesNotMatch(html,/<iframe\b|<video\b|figma\.com/);
+ assert.equal((html.match(/<img\b/g)||[]).length,3);
+ for(const file of ['discover.webp','recipe.webp','guided-cooking.webp']){
+  assert.ok(html.includes('src="/portfolio/assets/mealthinker/'+file+'"'));
+  await access('dist/assets/mealthinker/'+file);
+ }
+ assert.match(html,/not a released app/);
  const work=await readFile('dist/work/index.html','utf8');
  assert.match(work,/href="\/portfolio\/work\/mealthinker\//);
  assert.match(work,/Service design · Team project/);
