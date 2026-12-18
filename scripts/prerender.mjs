@@ -1,24 +1,94 @@
-import { readFile,writeFile,mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
-import { render,base,routePages,legacyPages,titles,locales,localPath,translate } from '../.ssr/entry-server.js';
-const template=await readFile('dist/index.html','utf8');
-const marker='<div id="root" data-page="home"></div>';
-if(!template.includes(marker))throw new Error('Missing root');
-const escapeHtml=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-async function write(path,file,title,locale='en',canonicalPath){
-  const site='https://dorottyaszikszo-szecsko.github.io'+base.replace(/\/$/,'');
-  const alternatives=canonicalPath?locales.map(lang=>'<link rel="alternate" hreflang="'+lang+'" href="'+site+localPath(lang,canonicalPath)+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+site+canonicalPath+'">'+
-  '<link rel="canonical" href="'+site+localPath(locale,canonicalPath)+'">':'';
-  const html=template.replace(marker,'<div id="root" data-page="home">'+render(path)+'</div>')
-    .replace(/<html lang="en"/,'<html lang="'+locale+'"')
-    .replace(/<title>.*?<\/title>/,'<title>'+escapeHtml(translate(locale,title))+' | Dorottya Szikszó-Szecskó</title>'+alternatives)
-    .replace(/(<meta name="description" content=")[^"]*"/,'$1'+escapeHtml(translate(locale,'Dorottya Szikszó-Szecskó: business, people, technology and human-centred design.'))+'"');
-  await mkdir(dirname(file),{recursive:true});
-  await writeFile(file,html);
+import {
+  render,
+  base,
+  routePages,
+  legacyPages,
+  titles,
+  locales,
+  localPath,
+  translate,
+  siteName,
+  siteOrigin,
+  siteDescription,
+} from '../.ssr/entry-server.js';
+
+const outputDirectory = 'dist';
+const template = await readFile(`${outputDirectory}/index.html`, 'utf8');
+const rootMarker = /<div id="root" data-page="home">\s*<\/div>/;
+const siteUrl = siteOrigin + base.replace(/\/$/, '');
+
+if (!rootMarker.test(template)) throw new Error('Missing root');
+
+function escapeHtml(text) {
+  return text
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
 }
-for(const [page,path] of Object.entries(routePages)){
- for(const locale of locales){const route=localPath(locale,path);await write(route,'dist'+route+'index.html',titles[page],locale,path);}
- const legacy=legacyPages[page];
- if(legacy&&legacy!='/index.html')await write(legacy,'dist'+legacy,titles[page],'en',path);
+
+function alternateLinks(locale, canonicalPath) {
+  if (!canonicalPath) return '';
+
+  const links = locales.map(
+    (language) =>
+      `<link rel="alternate" hreflang="${language}" href="${siteUrl + localPath(language, canonicalPath)}">`,
+  );
+  links.push(
+    `<link rel="alternate" hreflang="x-default" href="${siteUrl + canonicalPath}">`,
+    `<link rel="canonical" href="${siteUrl + localPath(locale, canonicalPath)}">`,
+  );
+  return links.join('');
 }
-await write('/not-found/','dist/404.html','Page not found');
+
+// Each public route gets a complete HTML document for direct visits on GitHub Pages.
+async function writePage({ path, file, title, locale = 'en', canonicalPath }) {
+  const pageTitle = escapeHtml(translate(locale, title)) + ' | ' + siteName;
+  const description = escapeHtml(translate(locale, siteDescription));
+  const html = template
+    .replace(rootMarker, () => `<div id="root" data-page="home">${render(path)}</div>`)
+    .replace(/<html lang="en"/, `<html lang="${locale}"`)
+    .replace(
+      /<title>.*?<\/title>/s,
+      () => `<title>${pageTitle}</title>${alternateLinks(locale, canonicalPath)}`,
+    )
+    .replace(
+      /(<meta\s+name="description"\s+content=")[^"]*"/,
+      (_, prefix) => `${prefix}${description}"`,
+    );
+
+  await mkdir(dirname(file), { recursive: true });
+  await writeFile(file, html);
+}
+
+for (const [page, path] of Object.entries(routePages)) {
+  for (const locale of locales) {
+    const route = localPath(locale, path);
+    await writePage({
+      path: route,
+      file: `${outputDirectory}${route}index.html`,
+      title: titles[page],
+      locale,
+      canonicalPath: path,
+    });
+  }
+
+  // Existing shared .html links must continue to work.
+  const legacy = legacyPages[page];
+  if (legacy && legacy !== '/index.html') {
+    await writePage({
+      path: legacy,
+      file: outputDirectory + legacy,
+      title: titles[page],
+      canonicalPath: path,
+    });
+  }
+}
+
+await writePage({
+  path: '/not-found/',
+  file: `${outputDirectory}/404.html`,
+  title: 'Page not found',
+});

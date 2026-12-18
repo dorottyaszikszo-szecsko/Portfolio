@@ -1,0 +1,155 @@
+/* Responsive overrides and reduced-motion preference. */
+@media (max-width: 1000px) {
+  .site {
+    padding: 28px 40px 42px;
+  }
+  .hero {
+    gap: 36px;
+  }
+  .header {
+    margin-bottom: 55px;
+    gap: 16px;
+  }
+  .header nav {
+    gap: 6px;
+  }
+  .about-hero {
+    gap: 32px;
+  }
+  .job h3 {
+    font-size: 1.882rem;
+  }
+}
+@media (max-width: 800px) {
+  :root {
+    font-size: 100%;
+  }
+  .site {
+    padding: 18px 22px 34px;
+  }
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+  .header nav {
+    flex: 1 0 100%;
+    justify-content: space-between;
+    gap: 0;
+    flex-wrap: wrap;
+  }
+  .header nav a {
+    padding: 10px 4px;
+    min-height: 44px;
+  }
+  .desktop-connect {
+    display: none;
+  }
+  .mobile-connect {
+    display: block;
+    justify-self: end;
+  }
+  .mobile-connect .button {
+    padding: 10px 16px;
+  }
+  .wordmark {
+    font-size: 1.812rem;
+  }
+  .hero,
+  .about-hero,
+  .beyond,
+  .job,
+  .timeline-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .hero {
+    margin: 0;
+  }
+  .grid-three,
+  .grid-two {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .site main {
+    gap: 40px;
+  }
+  .about-preview,
+  .panel,
+  .project-card {
+    padding: 22px;
+    border-radius: 22px;
+  }
+  .project-card {
+    min-height: 0;
+  }
+  .project-card strong {
+    margin-top: 6px;
+  }
+  .eyebrow {
+    font-size: 1.125rem;
+  }
+  .intro,
+  .about-hero p {
+    font-size: 1.125rem;
+  }
+  .portrait {
+    max-height: 490px;
+  }
+  .beyond img {
+    max-width: 100%;
+    max-height: 450px;
+  }
+  .stat strong {
+    font-size: 2.5rem;
+  }
+  .stats .stat {
+    padding: 20px;
+  }
+  .job {
+    padding: 25px 0;
+  }
+  .job h3 {
+    font-size: 1.875rem;
+  }
+  .timeline-row {
+    gap: 6px;
+  }
+  .footer {
+    margin-top: 48px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer > .button {
+    width: 100%;
+  }
+  .section-heading {
+    gap: 0;
+  }
+  .section-heading h2 {
+    margin-bottom: 0;
+  }
+  .about-preview p {
+    font-size: 1.062rem;
+  }
+  .actions .button {
+    flex: 1 1 8rem;
+    min-width: 0;
+  }
+  .preview-stats {
+    gap: 12px;
+  }
+  .header nav a {
+    font-size: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

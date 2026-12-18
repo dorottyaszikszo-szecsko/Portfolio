@@ -1,0 +1,65 @@
+/* Language navigation remains visible and usable with keyboard and without JS. */
+.language-switcher {
+  grid-column: 1/-1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: -20px;
+}
+.language-switcher a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.9412rem;
+  font-weight: 600;
+  color: var(--rose);
+}
+.language-switcher a[aria-current='true'] {
+  border-color: var(--border);
+  background: var(--pink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.language-switcher a:hover {
+  background: #fce5ef;
+}
+@media (max-width: 800px) {
+  .language-switcher {
+    margin: 0;
+    flex: 1 0 100%;
+    justify-content: flex-end;
+  }
+}
+/* Finnish and Hungarian have longer words; do not let min-content widths force overflow. */
+h1,
+h2,
+h3,
+h4,
+p,
+li,
+a,
+figcaption,
+dt,
+dd,
+span,
+strong {
+  overflow-wrap: anywhere;
+}
+.section-heading > *,
+.footer > *,
+.language-switcher > * {
+  min-width: 0;
+  max-width: 100%;
+}
+/* Keep the minimum hit target after the general reflow rule above. */
+.language-switcher a {
+  min-width: 44px;
+}
