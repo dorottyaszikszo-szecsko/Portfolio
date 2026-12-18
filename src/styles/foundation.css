@@ -1,0 +1,65 @@
+/* Design tokens, typography and baseline accessibility. */
+:root {
+  font-family: 'DM Sans Variable', 'DM Sans', sans-serif;
+  color: #2b2927;
+  background: #fff5fb;
+  font-size: 106.25%;
+  font-synthesis: none;
+  --rose: #7e1946;
+  --pink: #f8d3e2;
+  --green: #e2e9dd;
+  --lilac: #e8e2f2;
+  --white: #fffcfe;
+  --border: #a86d88;
+  --muted: #514943;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+a {
+  color: inherit;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--rose);
+  outline-offset: 4px;
+}
+p {
+  line-height: 1.55;
+  margin: 0.6em 0;
+  overflow-wrap: break-word;
+}
+h1,
+h2,
+h3,
+h4,
+.wordmark,
+.stat strong {
+  font-family: 'Frank Ruhl Libre Variable', 'Frank Ruhl Libre', Georgia, serif;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+h1 {
+  font-size: clamp(2.5rem, 5.3vw, 4.47rem);
+  margin: 0.35em 0;
+}
+h2 {
+  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+  margin-bottom: 0.55em;
+}
+h3 {
+  font-size: 1.8rem;
+  margin: 0.25em 0;
+}
+h4 {
+  font-size: 1.5rem;
+  color: var(--rose);
+  margin-bottom: 0.25em;
+}

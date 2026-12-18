@@ -1,0 +1,33 @@
+/* Protect the layout at narrow widths and enlarged text sizes. */
+.button,
+.stat span,
+.project-card span,
+.panel > span,
+.timeline-row > strong,
+.job > div {
+  overflow-wrap: anywhere;
+}
+.button {
+  max-width: 100%;
+}
+.header > * {
+  min-width: 0;
+}
+.hero > *,
+.about-hero > *,
+.beyond > * {
+  min-width: 0;
+}
+.preview-stats .stat {
+  min-width: 0;
+}
+.header nav a {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.mobile-connect {
+  max-width: 100%;
+}
+.site main > * {
+  min-width: 0;
+}
