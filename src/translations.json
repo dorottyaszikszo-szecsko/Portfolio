@@ -1,0 +1,1098 @@
+{
+  "Human-centred design · Team project": {
+    "fi": "Ihmislähtöinen suunnittelu · Ryhmäprojekti",
+    "hu": "Emberközpontú tervezés · Csapatprojekt"
+  },
+  "A university team project exploring how technology can simplify everyday meal decisions.": {
+    "fi": "Yliopiston ryhmäprojekti siitä, miten teknologia voi helpottaa jokapäiväisiä ruokavalintoja.",
+    "hu": "Egyetemi csapatprojekt arról, hogyan könnyítheti meg a technológia a mindennapi étkezési döntéseket."
+  },
+  "I independently created the primary user persona, Mikko, and took on an informal project management role. I facilitated team meetings, kept our work organised and managed the documentation for both mid-progress reports and the final report. The Figma interface, design system and interactive prototype were developed collaboratively by Team SHARK.": {
+    "fi": "Loin itsenäisesti pääkäyttäjäpersoonan Mikon ja otin epävirallisen projektipäällikön roolin. Fasilitoin tiimin kokouksia, pidin työn järjestyksessä ja vastasin kahden väliraportin ja loppuraportin dokumentaatiosta. Figma-käyttöliittymä, suunnittelujärjestelmä ja interaktiivinen prototyyppi syntyivät yhdessä Team SHARKin kanssa.",
+    "hu": "Önállóan készítettem el az elsődleges felhasználói perszónát, Mikkót, és informális projektmenedzseri szerepet vállaltam. Facilitáltam a csapat megbeszéléseit, összefogtam a munkát, és feleltem a két köztes és a zárójelentés dokumentációjáért. A Figma-felületet, a designrendszert és az interaktív prototípust a Team SHARK közösen készítette."
+  },
+  "Persona development, human-centred design, project coordination, meeting facilitation, documentation and collaborative Figma prototyping.": {
+    "fi": "Käyttäjäpersoonat, ihmislähtöinen suunnittelu, projektikoordinointi, kokousten fasilitointi, dokumentointi ja yhteinen prototypointi Figmassa.",
+    "hu": "Felhasználói perszónák, emberközpontú tervezés, projektkoordináció, megbeszélések facilitálása, dokumentáció és közös Figma-prototípuskészítés."
+  },
+  "Service design · Team project": {
+    "fi": "Palvelumuotoilu · Ryhmäprojekti",
+    "hu": "Szolgáltatástervezés · Csapatprojekt"
+  },
+  "Student lunch discount service": {
+    "fi": "Opiskelijoiden lounasalennuspalvelu",
+    "hu": "Diákkedvezményes ebédkereső"
+  },
+  "Exploring how students find affordable lunch options away from campus.": {
+    "fi": "Tutkimme, miten opiskelijat löytävät edullisia lounasvaihtoehtoja kampuksen ulkopuolelta.",
+    "hu": "Azt vizsgáltuk, hogyan találnak a hallgatók megfizethető ebédlehetőségeket az egyetemen kívül."
+  },
+  "I helped structure our project work, prepared interview questions and conducted two interviews. I contributed to identifying user needs and translating them into design ideas with the team.": {
+    "fi": "Autoin jäsentämään projektityötä, valmistelin haastattelukysymykset ja toteutin kaksi haastattelua. Osallistuin käyttäjätarpeiden tunnistamiseen ja niiden muuttamiseen suunnitteluideoiksi tiimin kanssa.",
+    "hu": "Segítettem strukturálni a projektmunkát, összeállítottam az interjúkérdéseket és két interjút készítettem. A csapattal együtt azonosítottuk a felhasználói igényeket és tervezési ötletekké alakítottuk őket."
+  },
+  "Semi-structured interviews, qualitative analysis, service design and project coordination.": {
+    "fi": "Puolistrukturoidut haastattelut, laadullinen analyysi, palvelumuotoilu ja projektikoordinointi.",
+    "hu": "Félig strukturált interjúk, kvalitatív elemzés, szolgáltatástervezés és projektkoordináció."
+  },
+  "Business & analytics · Individual project": {
+    "fi": "Liiketoiminta ja analytiikka · Yksilöprojekti",
+    "hu": "Üzlet és analitika · Egyéni projekt"
+  },
+  "Visual marketing & decision-making": {
+    "fi": "Visuaalinen markkinointi ja päätöksenteko",
+    "hu": "Vizuális marketing és döntéshozatal"
+  },
+  "Independent Bachelor’s thesis research on how visual marketing influences consumer decisions.": {
+    "fi": "Itsenäinen kandidaatintutkimus visuaalisen markkinoinnin vaikutuksesta kuluttajien päätöksiin.",
+    "hu": "Önálló alapszakos kutatás a vizuális marketing fogyasztói döntésekre gyakorolt hatásáról."
+  },
+  "I carried out the research analysis in Excel, using pivot tables, calculations and charts to understand and communicate patterns in the data.": {
+    "fi": "Toteutin tutkimusaineiston analyysin Excelillä käyttäen pivot-taulukoita, laskelmia ja kaavioita datassa näkyvien ilmiöiden ymmärtämiseen ja esittämiseen.",
+    "hu": "Excelben elemeztem a kutatási adatokat: kimutatások, számítások és diagramok segítségével értelmeztem és mutattam be az összefüggéseket."
+  },
+  "Research, Excel, data analysis, data visualisation and consumer behaviour.": {
+    "fi": "Tutkimus, Excel, data-analyysi, datan visualisointi ja kuluttajakäyttäytyminen.",
+    "hu": "Kutatás, Excel, adatelemzés, adatvizualizáció és fogyasztói magatartás."
+  },
+  "Marketing & operations · Professional experience": {
+    "fi": "Markkinointi ja operatiivinen toiminta · Työkokemus",
+    "hu": "Marketing és operatív munka · Szakmai tapasztalat"
+  },
+  "Behind the scenes at Budapest Park": {
+    "fi": "Budapest Parkin kulissien takana",
+    "hu": "A Budapest Park kulisszái mögött"
+  },
+  "Event communication, content planning and team coordination.": {
+    "fi": "Tapahtumaviestintää, sisältösuunnittelua ja tiimikoordinointia.",
+    "hu": "Rendezvénykommunikáció, tartalomtervezés és csapatkoordináció."
+  },
+  "I supported the season-opening press conference, corporate and partner events, venue anniversary activities, and communication across internal teams and external partners.": {
+    "fi": "Avustin kauden avauslehdistötilaisuuden, yritys- ja kumppanitapahtumien sekä juhlavuoden järjestelyissä ja sisäisessä ja ulkoisessa viestinnässä.",
+    "hu": "Közreműködtem a szezonnyitó sajtótájékoztató, vállalati és partnerrendezvények, valamint az évfordulós programok szervezésében és a belső és külső kommunikációban."
+  },
+  "Event coordination, stakeholder communication, content planning and teamwork.": {
+    "fi": "Tapahtumakoordinointi, sidosryhmäviestintä, sisältösuunnittelu ja tiimityö.",
+    "hu": "Rendezvénykoordináció, kapcsolattartás, tartalomtervezés és csapatmunka."
+  },
+  "Dorottya home": {
+    "fi": "Dorottyan etusivu",
+    "hu": "Dorottya kezdőlapja"
+  },
+  "Let’s connect": {
+    "fi": "Otetaan yhteyttä",
+    "hu": "Kapcsolódjunk"
+  },
+  "Main navigation": {
+    "fi": "Päävalikko",
+    "hu": "Fő navigáció"
+  },
+  "About": {
+    "fi": "Minusta",
+    "hu": "Rólam"
+  },
+  "My work": {
+    "fi": "Projektini",
+    "hu": "Munkáim"
+  },
+  "Experience": {
+    "fi": "Kokemus",
+    "hu": "Tapasztalat"
+  },
+  "Let’s make something work better.": {
+    "fi": "Tehdään asioista yhdessä toimivampia.",
+    "hu": "Tegyük együtt jobbá a dolgokat."
+  },
+  "Based in Finland · Open to new opportunities": {
+    "fi": "Asun Suomessa · Avoin uusille mahdollisuuksille",
+    "hu": "Finnországban élek · Nyitott vagyok új lehetőségekre"
+  },
+  "Connect with me on LinkedIn": {
+    "fi": "Ota yhteyttä LinkedInissä",
+    "hu": "Kapcsolódjunk LinkedInen"
+  },
+  "Read overview": {
+    "fi": "Lue lisää",
+    "hu": "Tudj meg többet"
+  },
+  "Hey, hi, hello, I'm Dorottya!": {
+    "fi": "Hei, moi, moikka, olen Dorottya!",
+    "hu": "Szia, helló, szervusz, Dorottya vagyok!"
+  },
+  "People, technology & a little less chaos.": {
+    "fi": "Ihmisiä, teknologiaa ja vähän vähemmän kaaosta.",
+    "hu": "Emberek, technológia és egy kicsit kevesebb káosz."
+  },
+  "Business-minded problem solver and Human-Technology Interaction MSc student. I love untangling chaos, helping people, and making everyday things work a little better.": {
+    "fi": "Liiketoimintaa ymmärtävä ongelmanratkaisija ja Human-Technology Interaction -maisteriopiskelija. Rakastan kaaoksen selkeyttämistä, ihmisten auttamista ja arjen sujuvoittamista.",
+    "hu": "Üzleti szemléletű problémamegoldó és Human-Technology Interaction mesterszakos hallgató vagyok. Szeretem kibogozni a káoszt, segíteni az embereknek és egy kicsit gördülékenyebbé tenni a mindennapokat."
+  },
+  "Explore my work": {
+    "fi": "Tutustu töihini",
+    "hu": "Nézd meg a munkáimat"
+  },
+  "Get to know me": {
+    "fi": "Tutustu minuun",
+    "hu": "Ismerj meg"
+  },
+  "A little about me.": {
+    "fi": "Hieman minusta.",
+    "hu": "Egy kicsit rólam."
+  },
+  "Hungarian by heart, based in Finland. Curious about AI, creative by nature and happiest when I have something to figure out.": {
+    "fi": "Sydämeltäni unkarilainen, kotini on Suomessa. Olen kiinnostunut tekoälystä, luova luonteeltani ja onnellisimmillani, kun saan selvittää jotakin uutta.",
+    "hu": "Szívemben magyar, az otthonom Finnországban van. Kíváncsi vagyok a mesterséges intelligenciára, természetemnél fogva kreatív, és akkor vagyok a legboldogabb, ha van mit megfejtenem."
+  },
+  "years of experience": {
+    "fi": "vuotta työkokemusta",
+    "hu": "év munkatapasztalat"
+  },
+  "team members led": {
+    "fi": "tiimin jäsentä johdettavana",
+    "hu": "fős vezetett csapat"
+  },
+  "Things I’ve worked on.": {
+    "fi": "Asioita, joiden parissa olen työskennellyt.",
+    "hu": "Néhány dolog, amin dolgoztam."
+  },
+  "View all projects": {
+    "fi": "Katso kaikki projektit",
+    "hu": "Összes projekt"
+  },
+  "Kind, not passive.": {
+    "fi": "Ystävällinen, mutta määrätietoinen.",
+    "hu": "Kedves, de határozott."
+  },
+  "I care about people and how they feel, but I also know when to take responsibility, make decisions and get things done.": {
+    "fi": "Välitän ihmisistä ja heidän tunteistaan, mutta osaan myös ottaa vastuuta, tehdä päätöksiä ja saada asioita valmiiksi.",
+    "hu": "Fontosak számomra az emberek és az érzéseik, de azt is tudom, mikor kell felelősséget vállalni, dönteni és elvégezni a feladatokat."
+  },
+  "Curious by default.": {
+    "fi": "Luonnostaan utelias.",
+    "hu": "Természetemnél fogva kíváncsi."
+  },
+  "I like figuring out why things work, asking questions and turning what I learn into something useful.": {
+    "fi": "Haluan ymmärtää, miksi asiat toimivat, kysyä kysymyksiä ja hyödyntää oppimaani käytännössä.",
+    "hu": "Szeretem megérteni, mi miért működik, kérdezni, és a tanultakat valami hasznossá alakítani."
+  },
+  "I’ll find a way.": {
+    "fi": "Löydän kyllä keinon.",
+    "hu": "Megtalálom a megoldást."
+  },
+  "If something goes wrong, I learn from it, make things right and keep moving towards the goal.": {
+    "fi": "Jos jokin menee pieleen, opin siitä, korjaan tilanteen ja jatkan kohti tavoitetta.",
+    "hu": "Ha valami félresiklik, tanulok belőle, helyrehozom, és tovább haladok a célom felé."
+  },
+  "Better together.": {
+    "fi": "Yhdessä parempia.",
+    "hu": "Együtt jobbak vagyunk."
+  },
+  "I love working with, for and among people. I want to be a colleague others can rely on, not just someone they enjoy talking to.": {
+    "fi": "Rakastan työskennellä ihmisten kanssa, heidän hyväkseen ja heidän keskellään. Haluan olla kollega, johon voi luottaa, en vain mukava juttuseura.",
+    "hu": "Szeretek emberekkel, emberekért és emberek között dolgozni. Olyan kolléga szeretnék lenni, akire számítani lehet, nem csak olyan, akivel jó beszélgetni."
+  },
+  "From bartender to leading teams of up to 25 people. I learned to bring structure to busy, people-focused operations.": {
+    "fi": "Baarimikosta jopa 25 hengen tiimin vetäjäksi. Opin tuomaan järjestystä kiireiseen, ihmisläheiseen työhön.",
+    "hu": "Pultosból akár 25 fős csapat vezetőjévé váltam. Megtanultam rendszert vinni a pörgős, emberközpontú munkába."
+  },
+  "Marketing & hospitality": {
+    "fi": "Markkinointi ja hotelliala",
+    "hu": "Marketing és vendéglátás"
+  },
+  "Marketing projects, events, hotel front office, reporting and solving customer problems.": {
+    "fi": "Markkinointiprojekteja, tapahtumia, hotellin vastaanottotyötä, raportointia ja asiakasongelmien ratkaisemista.",
+    "hu": "Marketingprojektek, rendezvények, szállodai recepciós munka, riportálás és ügyfélproblémák megoldása."
+  },
+  "From Budapest to Finland": {
+    "fi": "Budapestista Suomeen",
+    "hu": "Budapestről Finnországba"
+  },
+  "Starting over in a new country and learning Finnish to B1 level in about eight months.": {
+    "fi": "Uusi alku uudessa maassa ja suomen kielen oppiminen B1-tasolle noin kahdeksassa kuukaudessa.",
+    "hu": "Újrakezdés egy új országban és a finn nyelv elsajátítása B1 szintre körülbelül nyolc hónap alatt."
+  },
+  "BSc in Commerce & Marketing": {
+    "fi": "Kaupan ja markkinoinnin kandidaatin tutkinto",
+    "hu": "Kereskedelem és marketing BSc"
+  },
+  "Advertising and PR specialization, with a thesis on visual marketing and consumer decision-making.": {
+    "fi": "Mainontaan ja PR:ään erikoistuminen sekä opinnäytetyö visuaalisesta markkinoinnista ja kuluttajien päätöksenteosta.",
+    "hu": "Reklám és PR specializáció, szakdolgozat a vizuális marketingről és a fogyasztói döntéshozatalról."
+  },
+  "MSc in Human-Technology Interaction": {
+    "fi": "Human-Technology Interaction -maisteriopinnot",
+    "hu": "Human-Technology Interaction MSc"
+  },
+  "At Tampere University, exploring how technology can work better for people through research, design, programming and accessibility.": {
+    "fi": "Tampereen yliopistossa tutkin, miten teknologia voi palvella ihmisiä paremmin tutkimuksen, suunnittelun, ohjelmoinnin ja saavutettavuuden kautta.",
+    "hu": "A Tamperei Egyetemen azt tanulmányozom, hogyan szolgálhatja jobban az embereket a technológia kutatáson, tervezésen, programozáson és akadálymentességen keresztül."
+  },
+  "A little more about me": {
+    "fi": "Vähän lisää minusta",
+    "hu": "Egy kicsit többet rólam"
+  },
+  "Kind by nature.": {
+    "fi": "Luonnostani ystävällinen.",
+    "hu": "Természetemnél fogva kedves."
+  },
+  "Determined by choice.": {
+    "fi": "Valinnastani määrätietoinen.",
+    "hu": "Tudatosan kitartó."
+  },
+  "I’m Dorottya, originally from Budapest and now based in Finland. I come from a background in business, marketing and hospitality, and I’m currently studying Human-Technology Interaction at Tampere University.": {
+    "fi": "Olen Dorottya, alun perin Budapestista ja nykyään Suomessa asuva. Taustani on liiketoiminnassa, markkinoinnissa ja hotellialalla, ja opiskelen tällä hetkellä Human-Technology Interaction -maisteriohjelmassa Tampereen yliopistossa.",
+    "hu": "Dorottya vagyok, Budapestről származom, és jelenleg Finnországban élek. Üzleti, marketing- és vendéglátós háttérrel rendelkezem, jelenleg pedig Human-Technology Interaction mesterszakon tanulok a Tamperei Egyetemen."
+  },
+  "I want to bring warmth into the environments I work in. I also want to be someone people can genuinely rely on. I believe kindness and efficiency go hand in hand.": {
+    "fi": "Haluan tuoda lämpöä työympäristöihini ja olla ihminen, johon muut voivat aidosti luottaa. Uskon, että ystävällisyys ja tehokkuus kulkevat käsi kädessä.",
+    "hu": "Szeretnék melegséget vinni a munkakörnyezetembe, és olyan ember lenni, akire mások igazán számíthatnak. Hiszem, hogy a kedvesség és a hatékonyság kéz a kézben járnak."
+  },
+  "Dorottya smiling in a black blazer at a desk": {
+    "fi": "Dorottya hymyilee mustassa bleiserissä työpöydän ääressä",
+    "hu": "Dorottya mosolyog egy íróasztalnál, fekete blézerben"
+  },
+  "What makes me, me.": {
+    "fi": "Mikä tekee minusta minut.",
+    "hu": "Ami igazán én vagyok."
+  },
+  "I always find a way forward.": {
+    "fi": "Löydän aina tien eteenpäin.",
+    "hu": "Mindig megtalálom a továbbvezető utat."
+  },
+  "If I make a mistake, I’ll learn from it and make things right. If something goes sideways, I’ll figure it out. I might not take the shortest or easiest route, but when I set my mind to something, I’ll get there. Looking back, I’m proud not only of where I ended up, but of the entire journey that got me there.": {
+    "fi": "Jos teen virheen, opin siitä ja korjaan tilanteen. Jos jokin menee sivuraiteelle, selvitän sen. Reitti ei ehkä ole lyhin tai helpoin, mutta kun päätän jotakin, pääsen tavoitteeseeni. Taaksepäin katsoessani olen ylpeä sekä lopputuloksesta että koko matkasta.",
+    "hu": "Ha hibázom, tanulok belőle és helyrehozom. Ha valami félresiklik, megoldom. Lehet, hogy nem a legrövidebb vagy legkönnyebb úton jutok el a célomig, de ha valamire elszánom magam, odaérek. Visszatekintve nemcsak az eredményre, hanem a teljes útra is büszke vagyok."
+  },
+  "The journey so far.": {
+    "fi": "Matkani tähän asti.",
+    "hu": "Az eddigi utam."
+  },
+  "Dorottya in glasses and a bright green sweater": {
+    "fi": "Dorottya silmälaseissa ja kirkkaanvihreässä neuleessa",
+    "hu": "Dorottya szemüvegben és élénkzöld pulóverben"
+  },
+  "Beyond work.": {
+    "fi": "Työn ulkopuolella.",
+    "hu": "A munkán túl."
+  },
+  "When I’m not studying or working on something new, you’ll find me with a book, experimenting with creative tools or baking something for the people around me.": {
+    "fi": "Kun en opiskele tai työskentele uuden asian parissa, minut löytää kirjan ääreltä, kokeilemassa luovia työkaluja tai leipomassa läheisilleni.",
+    "hu": "Amikor éppen nem tanulok vagy valami újon dolgozom, olvasok, kreatív eszközökkel kísérletezem, vagy sütök valamit a körülöttem élőknek."
+  },
+  "Books & storytelling": {
+    "fi": "Kirjat ja tarinankerronta",
+    "hu": "Könyvek és történetmesélés"
+  },
+  "Reading, Bookstagram and writing.": {
+    "fi": "Lukeminen, Bookstagram ja kirjoittaminen.",
+    "hu": "Olvasás, Bookstagram és írás."
+  },
+  "Creative side": {
+    "fi": "Luova puoleni",
+    "hu": "Kreatív oldalam"
+  },
+  "Everyday phone snapshots, digital art, design and video editing.": {
+    "fi": "Arjen puhelinkuvat, digitaalinen taide, suunnittelu ja videoeditointi.",
+    "hu": "Mindennapi mobilfotók, digitális művészet, tervezés és videószerkesztés."
+  },
+  "Curiosity & play": {
+    "fi": "Uteliaisuus ja leikki",
+    "hu": "Kíváncsiság és játék"
+  },
+  "AI, robotics, emerging technology and mobile games.": {
+    "fi": "Tekoäly, robotiikka, uudet teknologiat ja mobiilipelit.",
+    "hu": "Mesterséges intelligencia, robotika, új technológiák és mobiljátékok."
+  },
+  "Explore my creative corner": {
+    "fi": "Tutustu luovaan nurkkaukseeni",
+    "hu": "Fedezd fel a kreatív sarkomat"
+  },
+  "Front Office Agent": {
+    "fi": "Vastaanottovirkailija",
+    "hu": "Szállodai recepciós"
+  },
+  "Customer support · Administration · Reporting": {
+    "fi": "Asiakaspalvelu · Hallinto · Raportointi",
+    "hu": "Ügyfélszolgálat · Adminisztráció · Riportálás"
+  },
+  "Managed daily reservations, group bookings, room allocation, invoicing and nightly reporting. Coordinated with colleagues across departments to keep operations accurate and guests informed.": {
+    "fi": "Hoidin päivittäisiä varauksia, ryhmävarauksia, huonejakoa, laskutusta ja yöraportointia. Tein yhteistyötä eri osastojen kanssa, jotta toiminta pysyi täsmällisenä ja asiakkaat ajan tasalla.",
+    "hu": "Napi foglalásokat, csoportos foglalásokat, szobabeosztást, számlázást és éjszakai riportálást kezeltem. A különböző részlegekkel együttműködve biztosítottam az adatok pontosságát és a vendégek tájékoztatását."
+  },
+  "Taking ownership beyond the front desk": {
+    "fi": "Vastuuta myös vastaanoton ulkopuolella",
+    "hu": "Felelősségvállalás a recepción túl"
+  },
+  "When a guest needed urgent medical help, I called an ambulance, arranged desk coverage, helped prepare essentials and translated between the guests and first responders. I followed up the next morning; the guests later thanked me by name for the care they received.": {
+    "fi": "Kun asiakas tarvitsi kiireellistä lääkärinapua, soitin ambulanssin, järjestin vastaanoton miehityksen, autoin pakkaamaan tarvittavat tavarat ja tulkkasin asiakkaiden ja ensihoitajien välillä. Kysyin vointia seuraavana aamuna; asiakkaat kiittivät minua myöhemmin nimeltä saamastaan huolenpidosta.",
+    "hu": "Amikor egy vendégnek sürgős orvosi segítségre volt szüksége, mentőt hívtam, megszerveztem a recepció helyettesítését, segítettem összepakolni a szükséges holmikat és tolmácsoltam a vendégek és a mentők között. Másnap reggel érdeklődtem a hogylétükről; később név szerint megköszönték a törődést."
+  },
+  "Marketing Intern": {
+    "fi": "Markkinointiharjoittelija",
+    "hu": "Marketinggyakornok"
+  },
+  "Marketing · Events · Stakeholder communication": {
+    "fi": "Markkinointi · Tapahtumat · Sidosryhmäviestintä",
+    "hu": "Marketing · Rendezvények · Kapcsolattartás"
+  },
+  "Supported marketing communications, content planning, partner coordination and event logistics. Helped with the season-opening press conference, corporate events and venue anniversary activities, working with internal teams and external partners.": {
+    "fi": "Avustin markkinointiviestinnässä, sisältösuunnittelussa, kumppanikoordinoinnissa ja tapahtumajärjestelyissä. Osallistuin kauden avauslehdistötilaisuuteen, yritystapahtumiin ja juhlavuoden toimintaan sisäisten tiimien ja ulkoisten kumppanien kanssa.",
+    "hu": "Marketingkommunikációt, tartalomtervezést, partnerkoordinációt és rendezvénylogisztikát támogattam. Közreműködtem a szezonnyitó sajtótájékoztatóban, vállalati rendezvényeken és évfordulós programokban, belső csapatokkal és külső partnerekkel együttműködve."
+  },
+  "From planning to execution": {
+    "fi": "Suunnittelusta toteutukseen",
+    "hu": "A tervezéstől a megvalósításig"
+  },
+  "Kept schedules, event information and communication materials aligned across teams, supporting the practical work behind public-facing campaigns and business events.": {
+    "fi": "Pidin aikataulut, tapahtumatiedot ja viestintämateriaalit yhdenmukaisina tiimien välillä ja tuin näin kampanjoiden ja yritystapahtumien käytännön toteutusta.",
+    "hu": "Összehangoltam a csapatok időbeosztását, rendezvényinformációit és kommunikációs anyagait, támogatva a kampányok és üzleti rendezvények gyakorlati megvalósítását."
+  },
+  "2018–2022 · Head bartender from 2020": {
+    "fi": "2018–2022 · Vastaava baarimikko vuodesta 2020",
+    "hu": "2018–2022 · Vezető pultos 2020-tól"
+  },
+  "Head Bartender": {
+    "fi": "Vastaava baarimikko",
+    "hu": "Vezető pultos"
+  },
+  "Team leadership · Inventory · Operational problem-solving": {
+    "fi": "Tiiminvetäminen · Inventaario · Operatiivinen ongelmanratkaisu",
+    "hu": "Csapatvezetés · Leltározás · Operatív problémamegoldás"
+  },
+  "Progressed from bartender to leading teams of 5–25. Coordinated schedules, breaks, onboarding and staff communication during events at a venue hosting up to 12,000 guests. On occasion, completed weekly inventory for all 15 bars.": {
+    "fi": "Etenin baarimikosta 5–25 hengen tiimien vetäjäksi. Koordinoin työvuoroja, taukoja, perehdytystä ja henkilöstöviestintää jopa 12 000 vieraan tapahtumapaikalla. Tein ajoittain kaikkien 15 baarin viikkoinventaarion.",
+    "hu": "Pultosból 5–25 fős csapatok vezetőjévé léptem elő. Munkaidőt, szüneteket, betanítást és belső kommunikációt koordináltam egy akár 12 000 vendéget befogadó rendezvényhelyszínen. Alkalmanként mind a 15 bár heti leltárát elvégeztem."
+  },
+  "Finding the issue behind the numbers": {
+    "fi": "Ongelman löytäminen lukujen takaa",
+    "hu": "A számok mögötti probléma megtalálása"
+  },
+  "An inventory report appeared to show several missing bottles. Instead of accepting the discrepancy or recounting everything, I traced the existing data and identified a unit-entry error: six litres had been submitted as six decilitres.": {
+    "fi": "Inventaarion mukaan useita pulloja näytti puuttuvan. Sen sijaan, että olisin hyväksynyt eron tai laskenut kaiken uudelleen, tutkin olemassa olevat tiedot ja löysin yksikkövirheen: kuusi litraa oli kirjattu kuutena desilitrana.",
+    "hu": "A leltárjelentés szerint több üveg hiányzott. Ahelyett, hogy elfogadtam volna az eltérést vagy mindent újraszámoltam volna, átnéztem a meglévő adatokat, és megtaláltam a mértékegységhibát: hat liter helyett hat deciliter került a rendszerbe."
+  },
+  "Experience & education": {
+    "fi": "Kokemus ja koulutus",
+    "hu": "Tapasztalat és tanulmányok"
+  },
+  "Learning by doing. Growing by taking ownership.": {
+    "fi": "Opin tekemällä. Kasvan ottamalla vastuuta.",
+    "hu": "Cselekvés közben tanulok. Felelősségvállalással fejlődöm."
+  },
+  "I’ve worked with people since I was a teenager. From busy events and hospitality to business studies and technology, every step has taught me something about how people, processes and systems work together.": {
+    "fi": "Olen työskennellyt ihmisten kanssa teini-iästä lähtien. Kiireisistä tapahtumista ja hotellialasta liiketoimintaopintoihin ja teknologiaan jokainen vaihe on opettanut, miten ihmiset, prosessit ja järjestelmät toimivat yhdessä.",
+    "hu": "Tizenéves korom óta emberekkel dolgozom. A pörgős rendezvényektől és vendéglátástól az üzleti tanulmányokig és a technológiáig minden állomás megtanított valamire arról, hogyan működnek együtt az emberek, folyamatok és rendszerek."
+  },
+  "Team members led": {
+    "fi": "Tiimin jäsentä johdettavana",
+    "hu": "Fős vezetett csapat"
+  },
+  "Bars covered in weekly inventory": {
+    "fi": "Baaria viikkoinventaariossa",
+    "hu": "Bár a heti leltárban"
+  },
+  "12,000": {
+    "fi": "12 000",
+    "hu": "12 000"
+  },
+  "Guests at venue capacity": {
+    "fi": "Vierasta tapahtumapaikan enimmäiskapasiteetti",
+    "hu": "Fős rendezvényhelyszíni kapacitás"
+  },
+  "Where I’ve worked.": {
+    "fi": "Missä olen työskennellyt.",
+    "hu": "Ahol dolgoztam."
+  },
+  "My proudest professional moment.": {
+    "fi": "Ammatillinen hetki, josta olen ylpein.",
+    "hu": "A szakmai pillanat, amelyre a legbüszkébb vagyok."
+  },
+  "I asked for the opportunity at 20.": {
+    "fi": "Pyysin mahdollisuutta 20-vuotiaana.",
+    "hu": "Húszévesen kértem a lehetőséget."
+  },
+  "At Budapest Park, I went from on-call bartender to head bartender, skipping the usual intermediate fixed-staff stage. I asked our operations manager if I could take on the role, and he said yes. Knowing how highly he valued established procedures made that trust mean even more to me.": {
+    "fi": "Budapest Parkissa etenin keikkabaarimikosta vastaavaksi baarimikoksi ohittaen tavallisen vakituisen baarimikon välivaiheen. Kysyin operatiiviselta päälliköltämme, voisinko ottaa roolin, ja hän suostui. Koska tiesin, kuinka paljon hän arvosti vakiintuneita käytäntöjä, hänen luottamuksensa merkitsi minulle erityisen paljon.",
+    "hu": "A Budapest Parkban beugrós pultosból vezető pultossá léptem elő, kihagyva a szokásos fix pultosi szintet. Megkérdeztem az operatív vezetőnket, vállalhatnám-e a szerepet, és igent mondott. Tudtam, mennyire ragaszkodik a szabályokhoz, így különösen sokat jelentett a bizalma."
+  },
+  "It taught me that taking initiative matters, but so does proving through your everyday work that you’re ready for responsibility.": {
+    "fi": "Opin, että aloitteellisuus on tärkeää, mutta yhtä tärkeää on osoittaa päivittäisessä työssä olevansa valmis vastuuseen.",
+    "hu": "Megtanultam, hogy a kezdeményezőkészség fontos, de az is, hogy a mindennapi munkáddal bizonyítsd: készen állsz a felelősségre."
+  },
+  "Where it all began.": {
+    "fi": "Mistä kaikki alkoi.",
+    "hu": "Ahol minden elkezdődött."
+  },
+  "My first summer job started at 15. At 16, I worked at McDonald’s alongside school for two years. From 17, I also worked ad hoc as a waiter for an event planning and catering company for around three years, gradually taking on event coordination responsibilities.": {
+    "fi": "Ensimmäinen kesätyöni alkoi 15-vuotiaana. 16-vuotiaana työskentelin McDonald’sissa koulun ohella kaksi vuotta. 17-vuotiaasta lähtien työskentelin myös satunnaisesti tarjoilijana tapahtuma- ja cateringyrityksessä noin kolme vuotta ja sain vähitellen tapahtumakoordinointitehtäviä.",
+    "hu": "Az első nyári munkámat 15 évesen kezdtem. 16 évesen két évig dolgoztam a McDonald’sban iskola mellett. 17 éves koromtól körülbelül három évig alkalmanként felszolgálóként dolgoztam egy rendezvényszervező és cateringcégnél, ahol fokozatosan koordinációs feladatokat is vállaltam."
+  },
+  "Those years shaped the way I work: show up, learn quickly, be dependable and help wherever you’re needed.": {
+    "fi": "Nuo vuodet muovasivat työskentelytapaani: ole läsnä, opi nopeasti, ole luotettava ja auta siellä, missä tarvitaan.",
+    "hu": "Ezek az évek formálták a munkához való hozzáállásomat: legyél jelen, tanulj gyorsan, legyél megbízható és segíts, ahol szükség van rád."
+  },
+  "What I’m learning.": {
+    "fi": "Mitä opiskelen.",
+    "hu": "Amit tanulok."
+  },
+  "2026–present": {
+    "fi": "2026–nykyhetki",
+    "hu": "2026–jelenleg"
+  },
+  "MSc, Human-Technology Interaction": {
+    "fi": "MSc, Human-Technology Interaction",
+    "hu": "MSc, Human-Technology Interaction"
+  },
+  "Tampere University": {
+    "fi": "Tampereen yliopisto",
+    "hu": "Tamperei Egyetem"
+  },
+  "Computing Sciences and Electrical Engineering": {
+    "fi": "Tietojenkäsittelytieteet ja sähkötekniikka",
+    "hu": "Informatika és villamosmérnöki tudományok"
+  },
+  "User research, human-centred design, service design, Python programming, psychology of interaction and accessibility.": {
+    "fi": "Käyttäjätutkimus, ihmislähtöinen suunnittelu, palvelumuotoilu, Python-ohjelmointi, vuorovaikutuksen psykologia ja saavutettavuus.",
+    "hu": "Felhasználói kutatás, emberközpontú tervezés, szolgáltatástervezés, Python-programozás, az interakció pszichológiája és akadálymentesség."
+  },
+  "A project I’m proud of": {
+    "fi": "Projekti, josta olen ylpeä",
+    "hu": "Egy projekt, amelyre büszke vagyok"
+  },
+  "MealThinker: a collaborative university project exploring everyday meal decisions. I independently created the primary persona, facilitated meetings and managed the project documentation, including two mid-progress reports and the final report.": {
+    "fi": "MealThinker: yliopiston ryhmäprojekti arjen ruokavalinnoista. Loin itsenäisesti pääpersoonan, fasilitoin kokouksia ja vastasin projektin dokumentaatiosta, mukaan lukien kaksi väliraporttia ja loppuraportti.",
+    "hu": "MealThinker: egyetemi csapatprojekt a mindennapi étkezési döntésekről. Önállóan készítettem az elsődleges perszónát, facilitáltam a megbeszéléseket és feleltem a projektdokumentációért, beleértve a két köztes és a zárójelentést."
+  },
+  "Graduated July 2025": {
+    "fi": "Valmistuin heinäkuussa 2025",
+    "hu": "Végeztem: 2025. július"
+  },
+  "BSc, Economist in Commerce & Marketing": {
+    "fi": "BSc, kaupan ja markkinoinnin ekonomi",
+    "hu": "BSc, kereskedelem és marketing közgazdász"
+  },
+  "Metropolitan University of Budapest": {
+    "fi": "Budapest Metropolitan University",
+    "hu": "Budapesti Metropolitan Egyetem"
+  },
+  "Advertising & PR specialization · GPA 4.25 / 5": {
+    "fi": "Mainonnan ja PR:n erikoistuminen · Keskiarvo 4,25 / 5",
+    "hu": "Reklám és PR specializáció · Átlag: 4,25 / 5"
+  },
+  "Statistics, finance, business IT, economics, marketing and supply chain management.": {
+    "fi": "Tilastotiede, rahoitus, liiketoiminnan tietotekniikka, taloustiede, markkinointi ja toimitusketjun hallinta.",
+    "hu": "Statisztika, pénzügy, üzleti informatika, közgazdaságtan, marketing és ellátásilánc-menedzsment."
+  },
+  "Thesis: The Impact of Visual Marketing on Consumer Decision-Making. I independently conducted the research analysis using Excel, pivot tables, calculations and data visualisation.": {
+    "fi": "Opinnäytetyö: Visuaalisen markkinoinnin vaikutus kuluttajien päätöksentekoon. Analysoin tutkimusaineiston itsenäisesti Excelillä käyttäen pivot-taulukoita, laskelmia ja datan visualisointia.",
+    "hu": "Szakdolgozat: A vizuális marketing hatása a vásárlói döntésekre. A kutatási adatokat önállóan elemeztem Excelben, kimutatások, számítások és adatvizualizáció segítségével."
+  },
+  "How it all comes together.": {
+    "fi": "Miten kaikki yhdistyy.",
+    "hu": "Ahogyan mindez összeáll."
+  },
+  "People & operations": {
+    "fi": "Ihmiset ja operatiivinen toiminta",
+    "hu": "Emberek és operáció"
+  },
+  "Team coordination, onboarding, customer communication, event logistics and cross-team collaboration.": {
+    "fi": "Tiimikoordinointi, perehdytys, asiakasviestintä, tapahtumajärjestelyt ja tiimien välinen yhteistyö.",
+    "hu": "Csapatkoordináció, betanítás, ügyfélkommunikáció, rendezvénylogisztika és részlegek közötti együttműködés."
+  },
+  "Analysis & business": {
+    "fi": "Analyysi ja liiketoiminta",
+    "hu": "Elemzés és üzlet"
+  },
+  "Excel (pivot tables, lookup functions and charts), reporting, research analysis, business processes and problem-solving.": {
+    "fi": "Excel (pivot-taulukot, hakufunktiot ja kaaviot), raportointi, tutkimusanalyysi, liiketoimintaprosessit ja ongelmanratkaisu.",
+    "hu": "Excel (kimutatások, keresőfüggvények és diagramok), riportálás, kutatáselemzés, üzleti folyamatok és problémamegoldás."
+  },
+  "Technology & creativity": {
+    "fi": "Teknologia ja luovuus",
+    "hu": "Technológia és kreativitás"
+  },
+  "Foundations in Python and SQL; Figma, Canva, MAXQDA and AI tools; interest in automation and accessibility.": {
+    "fi": "Pythonin ja SQL:n perusteet; Figma, Canva, MAXQDA ja tekoälytyökalut; kiinnostus automaatioon ja saavutettavuuteen.",
+    "hu": "Python- és SQL-alapok; Figma, Canva, MAXQDA és mesterségesintelligencia-eszközök; érdeklődés az automatizálás és az akadálymentesség iránt."
+  },
+  "Languages": {
+    "fi": "Kielet",
+    "hu": "Nyelvek"
+  },
+  "Hungarian (native), English (C1, IELTS) and Finnish (B1, YKI).": {
+    "fi": "Unkari (äidinkieli), englanti (C1, IELTS) ja suomi (B1, YKI).",
+    "hu": "Magyar (anyanyelv), angol (C1, IELTS) és finn (B1, YKI)."
+  },
+  "A few things I’ve worked on.": {
+    "fi": "Muutamia asioita, joiden parissa olen työskennellyt.",
+    "hu": "Néhány dolog, amin dolgoztam."
+  },
+  "A selection of experiences that bring together people, business, creativity and technology. For university team projects, I share what we created together and make my own contributions clear.": {
+    "fi": "Valikoima kokemuksia, joissa yhdistyvät ihmiset, liiketoiminta, luovuus ja teknologia. Yliopiston ryhmäprojekteissa esittelen yhteistä työtämme ja kerron selkeästi oman osuuteni.",
+    "hu": "Válogatás olyan tapasztalatokból, amelyekben az emberek, az üzlet, a kreativitás és a technológia találkoznak. Egyetemi csapatprojektek esetében bemutatom a közös munkánkat, és egyértelműen jelzem a saját hozzájárulásomat."
+  },
+  "Skills put into practice:": {
+    "fi": "Käytännössä hyödynnetyt taidot:",
+    "hu": "Gyakorlatban alkalmazott készségek:"
+  },
+  "Explore": {
+    "fi": "Tutustu",
+    "hu": "Fedezd fel:"
+  },
+  "My creative corner": {
+    "fi": "Luova nurkkaukseni",
+    "hu": "Kreatív sarkom"
+  },
+  "A little corner of my world: everyday moments, bookish content and creative experiments.": {
+    "fi": "Pieni pala maailmaani: arjen hetkiä, kirja-aiheista sisältöä ja luovia kokeiluja.",
+    "hu": "Egy kis szelet a világomból: mindennapi pillanatok, könyves tartalmak és kreatív kísérletek."
+  },
+  "Explore my collections": {
+    "fi": "Tutustu kokoelmiini",
+    "hu": "Fedezd fel a gyűjteményeimet"
+  },
+  "Email": {
+    "fi": "Sähköposti",
+    "hu": "E-mail"
+  },
+  "Send an email": {
+    "fi": "Lähetä sähköpostia",
+    "hu": "Írj e-mailt"
+  },
+  "Connect on LinkedIn": {
+    "fi": "Ota yhteyttä LinkedInissä",
+    "hu": "Kapcsolódjunk LinkedInen"
+  },
+  "Explore my GitHub": {
+    "fi": "Tutustu GitHubiini",
+    "hu": "Nézd meg a GitHubomat"
+  },
+  "Have an opportunity, a question, or just want to say hi? I’d genuinely love to hear from you.": {
+    "fi": "Onko sinulla mahdollisuus, kysymys tai haluatko vain moikata? Kuulisin sinusta todella mielelläni.",
+    "hu": "Van egy lehetőséged, kérdésed, vagy csak beköszönnél? Nagyon örülnék, ha hallanék rólad."
+  },
+  "Contact details": {
+    "fi": "Yhteystiedot",
+    "hu": "Elérhetőségek"
+  },
+  "Based in Finland, open to new opportunities.": {
+    "fi": "Asun Suomessa ja olen avoin uusille mahdollisuuksille.",
+    "hu": "Finnországban élek, és nyitott vagyok új lehetőségekre."
+  },
+  "I’m always happy to meet new people and talk about how we could work together.": {
+    "fi": "Tapaan aina mielelläni uusia ihmisiä ja keskustelen siitä, miten voisimme työskennellä yhdessä.",
+    "hu": "Mindig szívesen ismerkedem meg új emberekkel, és beszélgetek arról, hogyan dolgozhatnánk együtt."
+  },
+  "A little creativity goes a long way.": {
+    "fi": "Pienellä luovuudella pääsee pitkälle.",
+    "hu": "Egy kis kreativitás csodákra képes."
+  },
+  "Open collection": {
+    "fi": "Avaa kokoelma",
+    "hu": "Gyűjtemény megnyitása"
+  },
+  "My creative toolkit": {
+    "fi": "Luovat työkaluni",
+    "hu": "Kreatív eszközeim"
+  },
+  "← Back to creative corner": {
+    "fi": "← Takaisin luovaan nurkkaukseen",
+    "hu": "← Vissza a kreatív sarokhoz"
+  },
+  " gallery": {
+    "fi": " – galleria",
+    "hu": " – galéria"
+  },
+  "More to share soon.": {
+    "fi": "Lisää tulossa pian.",
+    "hu": "Hamarosan további tartalmak."
+  },
+  "I’m putting together a few of my favourite pieces for this collection.": {
+    "fi": "Kokoan tähän muutamia suosikkitöitäni.",
+    "hu": "Éppen összeállítok néhány kedvenc alkotást ehhez a gyűjteményhez."
+  },
+  "← Back to my work": {
+    "fi": "← Takaisin projekteihin",
+    "hu": "← Vissza a munkáimhoz"
+  },
+  "UX/UI DESIGN · UNIVERSITY PROJECT": {
+    "fi": "UX/UI-SUUNNITTELU · YLIOPISTOPROJEKTI",
+    "hu": "UX/UI TERVEZÉS · EGYETEMI PROJEKT"
+  },
+  "Less time wondering what to eat. More time enjoying it.": {
+    "fi": "Vähemmän aikaa ruoan miettimiseen. Enemmän aikaa siitä nauttimiseen.",
+    "hu": "Kevesebb idő azon gondolkodni, mit együnk. Több idő élvezni az ételt."
+  },
+  "A meal companion designed to reduce everyday decision fatigue, from choosing what to eat to actually getting dinner on the table.": {
+    "fi": "Ruokakumppani, joka helpottaa arjen päätösväsymystä ruoan valinnasta päivällisen valmistamiseen.",
+    "hu": "Egy étkezési segítő, amely csökkenti a mindennapi döntési fáradtságot az étel kiválasztásától a vacsora elkészítéséig."
+  },
+  "Tampere University · Human-Centred Design · Team SHARK · 2026": {
+    "fi": "Tampereen yliopisto · Ihmislähtöinen suunnittelu · Team SHARK · 2026",
+    "hu": "Tamperei Egyetem · Emberközpontú tervezés · Team SHARK · 2026"
+  },
+  "The challenge": {
+    "fi": "Haaste",
+    "hu": "A kihívás"
+  },
+  "Deciding what to eat can become surprisingly exhausting. Budget, preferences, allergies, ingredients, time and the temptation to order in all compete for attention. We wanted to make that decision simpler without taking the choice away from the user.": {
+    "fi": "Sen päättäminen, mitä söisi, voi olla yllättävän raskasta. Budjetti, mieltymykset, allergiat, raaka-aineet, aika ja houkutus tilata ruokaa kilpailevat huomiosta. Halusimme helpottaa päätöstä viemättä käyttäjältä valinnanvapautta.",
+    "hu": "Meglepően kimerítő lehet eldönteni, mit együnk. A költségvetés, az ízlés, az allergiák, a hozzávalók, az idő és az ételrendelés csábítása mind figyelmet igényelnek. Egyszerűbbé akartuk tenni a döntést anélkül, hogy elvennénk a felhasználó választási szabadságát."
+  },
+  "My role": {
+    "fi": "Oma roolini",
+    "hu": "A szerepem"
+  },
+  "MY INDIVIDUAL CONTRIBUTION": {
+    "fi": "OMA PANOKSENI",
+    "hu": "EGYÉNI HOZZÁJÁRULÁSOM"
+  },
+  "Meet Mikko, 28.": {
+    "fi": "Tutustu Mikkoon, 28 v.",
+    "hu": "Ismerd meg a 28 éves Mikkót."
+  },
+  "Mikko works full-time, goes to the gym, has basic cooking skills and balances cooking, ordering in and eating out. He has a peanut allergy and wants meals that suit his time, budget and preferences.": {
+    "fi": "Mikko työskentelee kokoaikaisesti, käy salilla, osaa valmistaa perusruokia ja vuorottelee kotona kokkaamisen, tilaamisen ja ulkona syömisen välillä. Hänellä on maapähkinäallergia ja hän haluaa aterioita, jotka sopivat hänen aikaansa, budjettiinsa ja mieltymyksiinsä.",
+    "hu": "Mikko teljes munkaidőben dolgozik, edzőterembe jár, alapvető főzési készségekkel rendelkezik, és felváltva főz otthon, rendel ételt vagy étteremben eszik. Földimogyoró-allergiája van, és olyan ételeket keres, amelyek illeszkednek az idejéhez, költségvetéséhez és ízléséhez."
+  },
+  "What Mikko needs": {
+    "fi": "Mitä Mikko tarvitsee",
+    "hu": "Mire van szüksége Mikkónak?"
+  },
+  "Less browsing and decision fatigue": {
+    "fi": "Vähemmän selailua ja päätösväsymystä",
+    "hu": "Kevesebb böngészés és döntési fáradtság"
+  },
+  "Simple recipes using familiar ingredients": {
+    "fi": "Helppoja reseptejä tutuista raaka-aineista",
+    "hu": "Egyszerű receptek ismert hozzávalókból"
+  },
+  "Clear allergen information": {
+    "fi": "Selkeää allergeenitietoa",
+    "hu": "Egyértelmű allergéninformáció"
+  },
+  "Flexible choices that fit the moment": {
+    "fi": "Tilanteeseen sopivia joustavia valintoja",
+    "hu": "Az adott helyzethez illő, rugalmas választás"
+  },
+  "How we responded": {
+    "fi": "Miten vastasimme tarpeisiin",
+    "hu": "Hogyan reagáltunk?"
+  },
+  "One relevant suggestion at a time": {
+    "fi": "Yksi sopiva ehdotus kerrallaan",
+    "hu": "Egyszerre egy releváns ajánlás"
+  },
+  "Reasons why a meal fits his preferences": {
+    "fi": "Perustelut sille, miksi ateria sopii hänen mieltymyksiinsä",
+    "hu": "Magyarázat arra, hogy miért illik az étel az ízléséhez"
+  },
+  "Ingredient and allergen information": {
+    "fi": "Raaka-aine- ja allergeenitiedot",
+    "hu": "Hozzávalók és allergéninformáció"
+  },
+  "Cook, order in or eat out options": {
+    "fi": "Mahdollisuus kokata, tilata tai syödä ulkona",
+    "hu": "Főzés, ételrendelés vagy étterem"
+  },
+  "From “what should I eat?” to dinner.": {
+    "fi": "Kysymyksestä ”mitä söisin?” päivälliseen.",
+    "hu": "A „mit egyek?” kérdéstől a vacsoráig."
+  },
+  "Find a meal": {
+    "fi": "Löydä ateria",
+    "hu": "Találj ételt"
+  },
+  "Personalised suggestions take preferences, budget and dietary requirements into account. Users can choose to cook or order food.": {
+    "fi": "Yksilölliset ehdotukset huomioivat mieltymykset, budjetin ja ruokavalion. Käyttäjä voi valita kokkaamisen tai tilaamisen.",
+    "hu": "A személyre szabott ajánlások figyelembe veszik az ízlést, a költségvetést és az étrendi igényeket. A felhasználó főzhet vagy rendelhet ételt."
+  },
+  "Make it work for you": {
+    "fi": "Sovita ateria omaan arkeesi",
+    "hu": "Alakítsd a saját igényeidhez"
+  },
+  "Allergen information, adjustable servings and an ingredient checklist help users decide whether a recipe fits their situation.": {
+    "fi": "Allergeenitiedot, muokattavat annoskoot ja raaka-ainelista auttavat arvioimaan, sopiiko resepti tilanteeseen.",
+    "hu": "Az allergéninformáció, az állítható adagszám és a hozzávalók ellenőrzőlistája segít eldönteni, hogy megfelelő-e a recept."
+  },
+  "Cook with confidence": {
+    "fi": "Kokkaa luottavaisin mielin",
+    "hu": "Főzz magabiztosan"
+  },
+  "Step-by-step instructions, images, timers and progress indicators support cooking; a completion rating helps close the experience.": {
+    "fi": "Vaiheittaiset ohjeet, kuvat, ajastimet ja edistymisen seuranta tukevat ruoanlaittoa; lopuksi käyttäjä voi arvioida kokemuksen.",
+    "hu": "A lépésenkénti útmutató, képek, időzítők és folyamatjelzők segítik a főzést; a végén értékelhető az élmény."
+  },
+  "TEAM SHARK · COLLABORATIVE DESIGN": {
+    "fi": "TEAM SHARK · YHTEINEN SUUNNITTELUTYÖ",
+    "hu": "TEAM SHARK · KÖZÖS TERVEZÉS"
+  },
+  "The prototype in action.": {
+    "fi": "Prototyyppi käytännössä.",
+    "hu": "A prototípus működés közben."
+  },
+  "Selected screens from our interactive Figma prototype, showing how the experience adapts to discovering a meal, reviewing a recipe and cooking on a larger screen. These are team-created designs from our university project, not a released app.": {
+    "fi": "Valikoituja näkymiä interaktiivisesta Figma-prototyypistämme. Ne näyttävät aterian löytämisen, reseptin tarkastelun ja kokkaamisen suuremmalla näytöllä. Nämä ovat yliopiston ryhmäprojektissa luotuja suunnitelmia, eivät julkaistu sovellus.",
+    "hu": "Válogatott képernyők az interaktív Figma-prototípusunkból: ételkeresés, recept áttekintése és főzés nagyobb kijelzőn. Egyetemi csapatprojektünk közös tervei, nem egy megjelent alkalmazás."
+  },
+  "Discover · iPhone": {
+    "fi": "Aterian löytäminen · iPhone",
+    "hu": "Ételkeresés · iPhone"
+  },
+  "Explains why the meal fits and lets the user skip, save or cook.": {
+    "fi": "Perustelee ateriaehdotuksen ja antaa mahdollisuuden ohittaa, tallentaa tai kokata.",
+    "hu": "Elmagyarázza, miért megfelelő az ajánlott étel, és lehetőséget ad kihagyni, menteni vagy elkészíteni."
+  },
+  "MealThinker mobile discovery screen with a suggested meal, reasons for the recommendation and actions to skip, save or cook.": {
+    "fi": "MealThinkerin mobiilinäkymä, jossa on ateriaehdotus, perustelut ja toiminnot ohittamiseen, tallentamiseen tai kokkaamiseen.",
+    "hu": "A MealThinker mobilos ételkereső képernyője ételajánlással, indoklással és kihagyási, mentési vagy főzési lehetőséggel."
+  },
+  "Recipe · iPhone": {
+    "fi": "Resepti · iPhone",
+    "hu": "Recept · iPhone"
+  },
+  "Surfaces ingredient checks, serving size and allergen information.": {
+    "fi": "Näyttää raaka-aineet, annoskoon ja allergeenitiedot.",
+    "hu": "Megjeleníti a hozzávalókat, az adagszámot és az allergéninformációt."
+  },
+  "MealThinker mobile recipe screen with meal information, serving size and ingredient checklist.": {
+    "fi": "MealThinkerin mobiilireseptinäkymä, jossa on ateriatiedot, annoskoko ja raaka-ainelista.",
+    "hu": "A MealThinker mobilos receptképernyője ételinformációval, adagszámmal és hozzávalólistával."
+  },
+  "Guided cooking · iPad": {
+    "fi": "Ohjattu kokkaaminen · iPad",
+    "hu": "Vezetett főzés · iPad"
+  },
+  "A larger layout supports step-by-step cooking, progress and tips.": {
+    "fi": "Suurempi näyttö tukee vaiheittaista kokkaamista, edistymisen seurantaa ja vinkkejä.",
+    "hu": "A nagyobb kijelző lépésenkénti főzést, folyamatkövetést és tippeket támogat."
+  },
+  "MealThinker tablet guided cooking screen with sequential instructions, food imagery and cooking progress.": {
+    "fi": "MealThinkerin tablettinäkymä, jossa on vaiheittaiset kokkausohjeet, ruokakuvia ja edistymisen seuranta.",
+    "hu": "A MealThinker tabletes főzőképernyője lépésenkénti útmutatóval, ételképekkel és folyamatjelzővel."
+  },
+  "View full size: ": {
+    "fi": "Katso täysikokoisena: ",
+    "hu": "Megtekintés teljes méretben: "
+  },
+  " screenshot": {
+    "fi": " – kuvakaappaus",
+    "hu": " – képernyőkép"
+  },
+  "View full size": {
+    "fi": "Katso täysikokoisena",
+    "hu": "Megtekintés teljes méretben"
+  },
+  "How we got there.": {
+    "fi": "Miten pääsimme tähän.",
+    "hu": "Hogyan jutottunk el idáig?"
+  },
+  "We shaped the concept around everyday needs, developed a persona and design goals, mapped the tasks and built an interactive prototype in Figma. The design evolved into a meal companion rather than just a meal suggestion tool.": {
+    "fi": "Muotoilimme konseptin arjen tarpeiden ympärille, loimme käyttäjäpersoonan ja suunnittelutavoitteet, kartoitimme tehtävät ja rakensimme interaktiivisen prototyypin Figmassa. Konsepti kehittyi pelkästä ruokaehdottajasta kokonaisvaltaiseksi ruokakumppaniksi.",
+    "hu": "A koncepciót a mindennapi igényekre építettük, perszónát és tervezési célokat alkottunk, feltérképeztük a feladatokat, és interaktív Figma-prototípust készítettünk. Az ötlet egy egyszerű ételajánlóból valódi étkezési segítővé fejlődött."
+  },
+  "A little nudge, not a lecture.": {
+    "fi": "Pieni kannustus, ei saarnaa.",
+    "hu": "Egy kis ösztönzés, nem kioktatás."
+  },
+  "I suggested encouraging users to cook with ingredients they already have while still respecting their freedom to order food. The idea was to promote more sustainable choices without making the experience feel restrictive.": {
+    "fi": "Ehdotin, että käyttäjiä kannustettaisiin kokkaamaan jo kotona olevista raaka-aineista kunnioittaen silti heidän vapauttaan tilata ruokaa. Ajatuksena oli edistää kestävämpiä valintoja ilman rajoittavaa kokemusta.",
+    "hu": "Azt javasoltam, hogy ösztönözzük a felhasználókat az otthon már meglévő hozzávalók felhasználására, miközben tiszteletben tartjuk az ételrendelés szabadságát. A cél a fenntarthatóbb választás ösztönzése volt korlátozó élmény nélkül."
+  },
+  "What we achieved": {
+    "fi": "Mitä saavutimme",
+    "hu": "Amit elértünk"
+  },
+  "We brought the concept to a detailed interactive prototype for both iPhone and iPad, adapting the experience to different contexts. It was one of the projects I felt proudest of because we turned our ideas into something that felt close to a real product.": {
+    "fi": "Veimme konseptin yksityiskohtaiseksi interaktiiviseksi prototyypiksi sekä iPhonelle että iPadille ja sovitimme kokemuksen eri tilanteisiin. Tämä on yksi projekteista, joista olen ylpein, sillä muunsimme ajatukset lähes oikealta tuotteelta tuntuvaan muotoon.",
+    "hu": "A koncepcióból részletes interaktív prototípust készítettünk iPhone-ra és iPadre, különböző használati helyzetekhez igazítva. Ez az egyik projekt, amelyre a legbüszkébb vagyok, mert az ötleteinkből egy szinte valódi terméknek érződő megoldás született."
+  },
+  "What I learned": {
+    "fi": "Mitä opin",
+    "hu": "Amit tanultam"
+  },
+  "Good design is about reducing friction, not adding features for the sake of it. I also learned how much I enjoy facilitating collaboration, making sense of messy ideas and turning them into something tangible.": {
+    "fi": "Hyvä suunnittelu vähentää kitkaa eikä lisää ominaisuuksia vain niiden vuoksi. Opin myös, kuinka paljon nautin yhteistyön fasilitoinnista, sekavien ajatusten jäsentämisestä ja konkreettiseksi tekemisestä.",
+    "hu": "A jó tervezés csökkenti a súrlódást, nem öncélúan ad hozzá funkciókat. Azt is megtanultam, mennyire élvezem az együttműködés facilitálását, a kusza ötletek rendszerezését és kézzelfoghatóvá alakítását."
+  },
+  "BUSINESS & ANALYTICS · INDIVIDUAL PROJECT": {
+    "fi": "LIIKETOIMINTA JA ANALYTIIKKA · YKSILÖPROJEKTI",
+    "hu": "ÜZLET ÉS ANALITIKA · EGYÉNI PROJEKT"
+  },
+  "The Impact of Visual Marketing on Consumer Decision-Making": {
+    "fi": "Visuaalisen markkinoinnin vaikutus kuluttajien päätöksentekoon",
+    "hu": "A vizuális marketing hatása a vásárlói döntésekre"
+  },
+  "My Bachelor’s thesis at Metropolitan University of Budapest explored how visual marketing influences consumer decisions.": {
+    "fi": "Kandidaatintutkielmani Budapest Metropolitan Universityssä käsitteli visuaalisen markkinoinnin vaikutusta kuluttajien päätöksentekoon.",
+    "hu": "A Budapesti Metropolitan Egyetemen írt szakdolgozatomban a vizuális marketing fogyasztói döntésekre gyakorolt hatását vizsgáltam."
+  },
+  "My approach": {
+    "fi": "Lähestymistapani",
+    "hu": "A megközelítésem"
+  },
+  "I independently carried out the research analysis using Excel, including pivot tables, calculations, charts and visualisations to explore and communicate patterns in the data.": {
+    "fi": "Analysoin tutkimusaineiston itsenäisesti Excelillä, käyttäen pivot-taulukoita, laskelmia, kaavioita ja visualisointeja datan ilmiöiden tutkimiseen ja esittämiseen.",
+    "hu": "Önállóan elemeztem a kutatási adatokat Excelben, kimutatásokat, számításokat, diagramokat és vizualizációkat használva az összefüggések feltárására és bemutatására."
+  },
+  "What I developed": {
+    "fi": "Mitä taitoja kehitin",
+    "hu": "Amit fejlesztettem"
+  },
+  "Research, data analysis, analytical thinking and connecting marketing concepts with consumer behaviour.": {
+    "fi": "Tutkimus, data-analyysi, analyyttinen ajattelu sekä markkinoinnin ja kuluttajakäyttäytymisen yhdistäminen.",
+    "hu": "Kutatás, adatelemzés, analitikus gondolkodás, valamint a marketingkoncepciók és a fogyasztói magatartás összekapcsolása."
+  },
+  "Why I’m proud of it": {
+    "fi": "Miksi olen siitä ylpeä",
+    "hu": "Miért vagyok rá büszke?"
+  },
+  "This project brought together the creative and analytical sides of my degree, and gave me the chance to take responsibility for an independent research project from analysis to written presentation.": {
+    "fi": "Projekti yhdisti tutkintoni luovan ja analyyttisen puolen ja antoi minulle mahdollisuuden vastata itsenäisestä tutkimustyöstä analyysistä kirjalliseen esitykseen asti.",
+    "hu": "A projekt összekapcsolta a képzésem kreatív és analitikus oldalát, és lehetőséget adott arra, hogy önálló kutatási munkáért feleljek az elemzéstől az írásos bemutatásig."
+  },
+  "Page not found": {
+    "fi": "Sivua ei löydy",
+    "hu": "Az oldal nem található"
+  },
+  "Let’s get you back on track.": {
+    "fi": "Palataan oikealle polulle.",
+    "hu": "Térjünk vissza a jó útra."
+  },
+  "Back to home": {
+    "fi": "Takaisin etusivulle",
+    "hu": "Vissza a kezdőlapra"
+  },
+  "Skip to content": {
+    "fi": "Siirry sisältöön",
+    "hu": "Ugrás a tartalomra"
+  },
+  "Language": {
+    "fi": "Kieli",
+    "hu": "Nyelv"
+  },
+  "Portfolio": {
+    "fi": "Portfolio",
+    "hu": "Portfólió"
+  },
+  "About me": {
+    "fi": "Minusta",
+    "hu": "Rólam"
+  },
+  "Contact": {
+    "fi": "Yhteystiedot",
+    "hu": "Kapcsolat"
+  },
+  "Creative corner": {
+    "fi": "Luova nurkkaus",
+    "hu": "Kreatív sarok"
+  },
+  "Everyday moments": {
+    "fi": "Arjen hetkiä",
+    "hu": "Mindennapi pillanatok"
+  },
+  "Little snapshots of everyday life, taken on my phone simply because I enjoy capturing memories.": {
+    "fi": "Pieniä kuvia arjesta, otettu puhelimella ihan vain muistojen tallentamisen ilosta.",
+    "hu": "Kis pillanatok a mindennapokból, telefonnal megörökítve, egyszerűen azért, mert szeretem elraktározni az emlékeket."
+  },
+  "Book reviews, visual styling and social content from my little corner of the reading community.": {
+    "fi": "Kirja-arvosteluja, visuaalisia sommitteluja ja somesisältöä omasta pienestä lukuyhteisöni nurkkauksesta.",
+    "hu": "Könyvajánlók, vizuális kompozíciók és közösségi tartalmak az olvasóközösség saját kis sarkából."
+  },
+  "Made by me": {
+    "fi": "Minun tekemääni",
+    "hu": "Saját alkotásaim"
+  },
+  "Digital illustrations and creative experiments in Procreate. A place to play with colour, composition and new ideas.": {
+    "fi": "Digitaalisia kuvituksia ja luovia kokeiluja Procreatella. Paikka leikitellä väreillä, sommittelulla ja uusilla ideoilla.",
+    "hu": "Digitális illusztrációk és kreatív kísérletek Procreate-ben. Egy hely, ahol szabadon játszhatok a színekkel, a kompozícióval és új ötletekkel."
+  },
+  "Marketing & events": {
+    "fi": "Markkinointi ja tapahtumat",
+    "hu": "Marketing és rendezvények"
+  },
+  "Selected visuals from marketing projects, event coordination, coursework and hospitality design. Collaborative work is credited in context.": {
+    "fi": "Valikoituja visuaalisia töitä markkinointiprojekteista, tapahtumakoordinoinnista, opinnoista ja ravintola-alan suunnittelusta. Yhteistyössä tehdyt työt on merkitty erikseen.",
+    "hu": "Válogatott vizuális anyagok marketingprojektekből, rendezvénykoordinációból, tanulmányokból és vendéglátós tervezésből. A közös munkák hozzájárulásait külön jelzem."
+  },
+  "2026–now": {
+    "fi": "2026–nykyhetki",
+    "hu": "2026–jelenleg"
+  },
+  "Dorottya Szikszó-Szecskó: business, people, technology and human-centred design.": {
+    "fi": "Dorottya Szikszó-Szecskó: liiketoiminta, ihmiset, teknologia ja ihmislähtöinen suunnittelu.",
+    "hu": "Dorottya Szikszó-Szecskó: üzlet, emberek, technológia és emberközpontú tervezés."
+  },
+  "Lights hanging from a tree at Budapest Park at dusk.": {
+    "fi": "Valoja Budapest Parkin puussa iltahämärässä.",
+    "hu": "Fények egy fán a Budapest Parkban alkonyatkor."
+  },
+  "Budapest Park · on-site social content": {
+    "fi": "Budapest Park · sisältöä paikan päältä",
+    "hu": "Budapest Park · helyszíni tartalom"
+  },
+  "Colourful Salsa Social event graphic.": {
+    "fi": "Värikäs Salsa Social -tapahtumagrafiikka.",
+    "hu": "Színes Salsa Social rendezvénygrafika."
+  },
+  "Budapest Park · collaborative graphic design": {
+    "fi": "Budapest Park · yhteinen graafinen suunnittelu",
+    "hu": "Budapest Park · közös grafikai munka"
+  },
+  "Branded drinks and bar counter at a SHOT21 production.": {
+    "fi": "Brändättyjä juomia ja baaritiski SHOT21-tuotannossa.",
+    "hu": "Márkázott italok és bárpult a SHOT21 produkcióban."
+  },
+  "SHOT21 · campaign and production coordination": {
+    "fi": "SHOT21 · kampanja- ja tuotantokoordinointi",
+    "hu": "SHOT21 · kampány- és produkciókoordináció"
+  },
+  "Behind-the-scenes photograph of a camera filming a person at a table.": {
+    "fi": "Kuva kulissien takaa: kamera kuvaa pöydän ääressä olevaa henkilöä.",
+    "hu": "Kulisszafotó: kamera filmez egy asztalnál ülő személyt."
+  },
+  "SHOT21 · photoshoot and video coordination": {
+    "fi": "SHOT21 · kuvausten koordinointi",
+    "hu": "SHOT21 · fotózás és videó koordinációja"
+  },
+  "Costumed performer at a Budapest Park event.": {
+    "fi": "Pukuun pukeutunut esiintyjä Budapest Parkin tapahtumassa.",
+    "hu": "Jelmezes fellépő egy Budapest Park-rendezvényen."
+  },
+  "Budapest Park · anniversary event coordination": {
+    "fi": "Budapest Park · juhlatapahtuman koordinointi",
+    "hu": "Budapest Park · évfordulós rendezvényszervezés"
+  },
+  "Two costumed performers at Budapest Park.": {
+    "fi": "Kaksi pukuun pukeutunutta esiintyjää Budapest Parkissa.",
+    "hu": "Két jelmezes fellépő a Budapest Parkban."
+  },
+  "People gathered at a charity run starting area.": {
+    "fi": "Ihmisiä hyväntekeväisyysjuoksun lähtöalueella.",
+    "hu": "Résztvevők egy jótékonysági futás rajtjánál."
+  },
+  "Budapest Park · charity run support": {
+    "fi": "Budapest Park · hyväntekeväisyysjuoksun järjestelyt",
+    "hu": "Budapest Park · jótékonysági futás szervezése"
+  },
+  "Green cocktail menu with illustrated lime and drink descriptions.": {
+    "fi": "Vihreä cocktailmenu, jossa on limettikuvitus ja juomakuvaukset.",
+    "hu": "Zöld koktélmenü lime-illusztrációval és italleírásokkal."
+  },
+  "B&B Hotel · cocktail menu design": {
+    "fi": "B&B Hotel · cocktailmenun suunnittelu",
+    "hu": "B&B Hotel · koktélmenü tervezése"
+  },
+  "Pink seasonal cocktail promotion with two illustrated drinks.": {
+    "fi": "Vaaleanpunainen kausitarjous, jossa on kaksi kuvitettua cocktailia.",
+    "hu": "Rózsaszín szezonális koktélakció két illusztrált itallal."
+  },
+  "B&B Hotel · seasonal promotional flyer": {
+    "fi": "B&B Hotel · kausimainos",
+    "hu": "B&B Hotel · szezonális szórólap"
+  },
+  "Seasonal mulled wine poster with illustrated mug.": {
+    "fi": "Kausimainos glögistä kuvitettuna mukilla.",
+    "hu": "Szezonális forraltbor-plakát illusztrált bögrével."
+  },
+  "B&Bistro logo concept with food illustration.": {
+    "fi": "B&Bistro-logokonsepti ruokakuvituksella.",
+    "hu": "B&Bistro logókoncepció ételillusztrációval."
+  },
+  "B&B Hotel · concept logo design": {
+    "fi": "B&B Hotel · logokonsepti",
+    "hu": "B&B Hotel · logókoncepció"
+  },
+  "B&Beerstro logo concept with beer and food illustrations.": {
+    "fi": "B&Beerstro-logokonsepti olut- ja ruokakuvituksella.",
+    "hu": "B&Beerstro logókoncepció sör- és ételillusztrációval."
+  },
+  "Social media post concept featuring sparkling wine beside a pool.": {
+    "fi": "Sosiaalisen median julkaisukonsepti kuohuviinistä altaan äärellä.",
+    "hu": "Közösségimédia-poszt koncepció pezsgővel egy medence mellett."
+  },
+  "Marketing studies · content project": {
+    "fi": "Markkinointiopinnot · sisältöprojekti",
+    "hu": "Marketingtanulmányok · tartalomprojekt"
+  },
+  "Social media post concept showing two raised glasses outdoors.": {
+    "fi": "Sosiaalisen median julkaisukonsepti kahdesta ulkona kohotetusta lasista.",
+    "hu": "Közösségimédia-poszt koncepció két magasba emelt pohárral a szabadban."
+  },
+  "Book review composition featuring Country Crimes against a light patterned background.": {
+    "fi": "Kirja-arvostelukuva: Country Crimes vaalealla kuviollisella taustalla.",
+    "hu": "Könyvajánló-kompozíció a Country Crimes kötettel, világos mintás háttéren."
+  },
+  "Bookstagram · book review styling": {
+    "fi": "Bookstagram · kirja-arvostelun sommittelu",
+    "hu": "Bookstagram · könyvajánló vizuális kompozíció"
+  },
+  "Dark book review composition with three book covers.": {
+    "fi": "Tumma kirja-arvostelukuva kolmella kirjan kannella.",
+    "hu": "Sötét könyvajánló-kompozíció három könyvborítóval."
+  },
+  "Stylised digital illustration of three people in muted colours.": {
+    "fi": "Tyylitelty digitaalinen kuvitus kolmesta henkilöstä murretuissa väreissä.",
+    "hu": "Stilizált digitális illusztráció három emberről tompa színekkel."
+  },
+  "Procreate · digital illustration": {
+    "fi": "Procreate · digitaalinen kuvitus",
+    "hu": "Procreate · digitális illusztráció"
+  },
+  "MealThinker": {
+    "fi": "MealThinker",
+    "hu": "MealThinker"
+  },
+  "dorottya.": {
+    "fi": "dorottya.",
+    "hu": "dorottya."
+  },
+  "5+": {
+    "fi": "5+",
+    "hu": "5+"
+  },
+  "25": {
+    "fi": "25",
+    "hu": "25"
+  },
+  "Budapest Park": {
+    "fi": "Budapest Park",
+    "hu": "Budapest Park"
+  },
+  "2022–2023": {
+    "fi": "2022–2023",
+    "hu": "2022–2023"
+  },
+  "2022": {
+    "fi": "2022",
+    "hu": "2022"
+  },
+  "15": {
+    "fi": "15",
+    "hu": "15"
+  },
+  "→": {
+    "fi": "→",
+    "hu": "→"
+  },
+  "LinkedIn": {
+    "fi": "LinkedIn",
+    "hu": "LinkedIn"
+  },
+  "GitHub": {
+    "fi": "GitHub",
+    "hu": "GitHub"
+  },
+  "↗": {
+    "fi": "↗",
+    "hu": "↗"
+  },
+  "Canva · Figma · Procreate · Lightroom · CapCut": {
+    "fi": "Canva · Figma · Procreate · Lightroom · CapCut",
+    "hu": "Canva · Figma · Procreate · Lightroom · CapCut"
+  },
+  "Bookstagram": {
+    "fi": "Bookstagram",
+    "hu": "Bookstagram"
+  }
+}

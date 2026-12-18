@@ -34,7 +34,7 @@ try {
     ...(process.env.CHROMIUM_ARGS ? { args: JSON.parse(process.env.CHROMIUM_ARGS) } : {})
   });
   for (const width of widths) {
-    for (const name of pages) {
+    for (const name of [...pages,...((width===320||width===1440)?['fi','hu'].flatMap(lang=>pages.map(p=>lang+'/'+p)):[])]) {
       const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
       try {
         const page = await context.newPage();
@@ -63,9 +63,12 @@ try {
         for (const role of ['banner', 'navigation', 'main', 'contentinfo']) assert.equal(await page.getByRole(role).count(), 1, label + ': landmark ' + role);
         assert.equal(info.transition, '0s', label + ': reduced motion');
         // Compare keyboard order with the visually ordered header actions.
+        const locale=name.startsWith('fi/')?'fi':name.startsWith('hu/')?'hu':'en';
+        assert.equal(await page.locator('html').getAttribute('lang'),locale);
+        const labels={en:['Skip to content','Let’s connect','About','My work','Experience'],fi:['Siirry sisältöön','Otetaan yhteyttä','Minusta','Projektini','Kokemus'],hu:['Ugrás a tartalomra','Kapcsolódjunk','Rólam','Munkáim','Tapasztalat']}[locale];
         const expected = width <= 800
-          ? ['Skip to content', 'dorottya.', 'Let’s connect', 'About', 'My work', 'Experience']
-          : ['Skip to content', 'dorottya.', 'About', 'My work', 'Experience', 'Let’s connect'];
+          ? [labels[0], 'dorottya.',labels[1],labels[2],labels[3],labels[4],'English','Suomi','Magyar']
+          : [labels[0], 'dorottya.',labels[2],labels[3],labels[4],labels[1],'English','Suomi','Magyar'];
         for (const text of expected) {
           await page.keyboard.press('Tab');
           const focused = await page.evaluate(() => ({
@@ -109,7 +112,15 @@ try {
     await page.goto(base+'creative/bookstagram/');
     await page.reload();
     assert.ok(await page.getByRole('heading',{name:'Bookstagram',exact:true}).isVisible());
-    console.log('PASS client routing, history, focus, title and deep-link reload');
+    await page.getByRole('link',{name:'Suomi',exact:true}).click();
+    await page.waitForURL('**/fi/creative/bookstagram/');
+    await page.waitForFunction(()=>document.documentElement.lang==='fi');
+    assert.equal(await page.locator('html').getAttribute('lang'),'fi');
+    await page.getByRole('link',{name:'Magyar',exact:true}).click();
+    await page.waitForURL('**/hu/creative/bookstagram/');
+    await page.reload();
+    assert.equal(await page.locator('html').getAttribute('lang'),'hu');
+    console.log('PASS client routing, language switching, history, focus, title and deep-link reload');
   } finally {await routed.close();}
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false });
   try {
@@ -129,9 +140,12 @@ try {
       assert.ok(page.url().endsWith('creative/'+c.id+'/'));
       await page.getByRole('link', {name:/Back to creative corner/}).click();
     }
-    console.log('PASS: navigation without JavaScript');
+    await page.getByRole('link',{name:'Suomi',exact:true}).click();
+    assert.ok(page.url().endsWith('fi/creative/'));
+    assert.equal(await page.locator('html').getAttribute('lang'),'fi');
+    console.log('PASS: navigation and language switching without JavaScript');
   } finally { await context.close(); }
-  console.log(6*pages.length+' responsive page combinations passed, plus '+2*pages.length+' axe scans and no-JavaScript navigation.');
+  console.log(10*pages.length+' responsive page combinations passed, plus '+6*pages.length+' axe scans and no-JavaScript navigation.');
 } finally {
   await browser?.close();
   server.close();

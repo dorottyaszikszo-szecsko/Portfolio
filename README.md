@@ -17,11 +17,15 @@ The default base is lowercase `/portfolio/`. Set `PORTFOLIO_BASE=/` at build tim
 
 ## Pages
 
-Home, About, Experience & Education, My Work, MealThinker, Bachelor’s thesis, Creative Corner, three creative libraries, and Contact. MealThinker describes personal contributions and the team process with three credited screenshots from the portfolio design. The interactive team prototype and source files are not published. The thesis summary uses only confirmed facts.
+Home, About, Experience & Education, My Work, MealThinker, Bachelor’s thesis, Creative Corner, four creative libraries, and Contact. MealThinker describes personal contributions and the team process with three credited screenshots from the portfolio design. The interactive team prototype and source files are not published. The thesis summary uses only confirmed facts.
+
+## Internationalization
+
+English is the default at existing URLs; Finnish and Hungarian use /fi/ and /hu/ under the portfolio base. The language switcher stays on the current page and all versions are prerendered, including translated titles, descriptions, document language and hreflang links. Edit src/translations.json for Finnish and Hungarian translations when changing visible text. Image captions and alternative text are translated; the original visual assets retain their source language.
 
 ## Creative collections
 
-Place approved original images in `public/assets/` and add entries to the relevant `images` array in `src/collections.json` with `src` (filename), descriptive `alt` and optional `caption`. The galleries are already accessible, using a clear empty state until images are available. Never add unapproved team or private materials.
+Place approved original images in `public/assets/` and add entries to the relevant `images` array in `src/collections.json` with `src` (filename), descriptive `alt` and optional `caption`. The Canva portfolio supplied 17 creative and professional visuals, optimized into local WebP files; the everyday moments collection retains its empty state because the Canva site did not contain personal everyday photos. Each image links to a full-size version and has translated alternative text and contextual captions. Never add unapproved team or private materials.
 
 ## Browser accessibility and responsive regression checks
 

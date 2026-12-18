@@ -11,13 +11,142 @@
     "title": "Bookstagram",
     "description": "Book reviews, visual styling and social content from my little corner of the reading community.",
     "tone": "pink",
-    "images": []
+    "images": [
+      {
+        "src": "creative/bookstagram/country-crimes.webp",
+        "alt": "Book review composition featuring Country Crimes against a light patterned background.",
+        "caption": "Bookstagram · book review styling",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "src": "creative/bookstagram/book-trio.webp",
+        "alt": "Dark book review composition with three book covers.",
+        "caption": "Bookstagram · book review styling",
+        "width": 960,
+        "height": 1200
+      }
+    ]
   },
   {
     "id": "made-by-me",
     "title": "Made by me",
     "description": "Digital illustrations and creative experiments in Procreate. A place to play with colour, composition and new ideas.",
     "tone": "lilac",
-    "images": []
+    "images": [
+      {
+        "src": "creative/made-by-me/digital-portrait.webp",
+        "alt": "Stylised digital illustration of three people in muted colours.",
+        "caption": "Procreate · digital illustration",
+        "width": 1200,
+        "height": 1033
+      }
+    ]
+  },
+  {
+    "id": "marketing-events",
+    "title": "Marketing & events",
+    "description": "Selected visuals from marketing projects, event coordination, coursework and hospitality design. Collaborative work is credited in context.",
+    "tone": "green",
+    "images": [
+      {
+        "src": "creative/marketing-events/budapest-park-evening.webp",
+        "alt": "Lights hanging from a tree at Budapest Park at dusk.",
+        "caption": "Budapest Park · on-site social content",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/salsa-social.webp",
+        "alt": "Colourful Salsa Social event graphic.",
+        "caption": "Budapest Park · collaborative graphic design",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/shot21-production.webp",
+        "alt": "Branded drinks and bar counter at a SHOT21 production.",
+        "caption": "SHOT21 · campaign and production coordination",
+        "width": 976,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/shot21-behind-scenes.webp",
+        "alt": "Behind-the-scenes photograph of a camera filming a person at a table.",
+        "caption": "SHOT21 · photoshoot and video coordination",
+        "width": 981,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/park-anniversary.webp",
+        "alt": "Costumed performer at a Budapest Park event.",
+        "caption": "Budapest Park · anniversary event coordination",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "src": "creative/marketing-events/park-performers.webp",
+        "alt": "Two costumed performers at Budapest Park.",
+        "caption": "Budapest Park · anniversary event coordination",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "src": "creative/marketing-events/charity-run.webp",
+        "alt": "People gathered at a charity run starting area.",
+        "caption": "Budapest Park · charity run support",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/cocktail-menu.webp",
+        "alt": "Green cocktail menu with illustrated lime and drink descriptions.",
+        "caption": "B&B Hotel · cocktail menu design",
+        "width": 848,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/cocktail-flyer.webp",
+        "alt": "Pink seasonal cocktail promotion with two illustrated drinks.",
+        "caption": "B&B Hotel · seasonal promotional flyer",
+        "width": 849,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/mulled-wine-flyer.webp",
+        "alt": "Seasonal mulled wine poster with illustrated mug.",
+        "caption": "B&B Hotel · seasonal promotional flyer",
+        "width": 848,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/bistro-logo-concept.webp",
+        "alt": "B&Bistro logo concept with food illustration.",
+        "caption": "B&B Hotel · concept logo design",
+        "width": 1200,
+        "height": 864
+      },
+      {
+        "src": "creative/marketing-events/beerstro-logo-concept.webp",
+        "alt": "B&Beerstro logo concept with beer and food illustrations.",
+        "caption": "B&B Hotel · concept logo design",
+        "width": 1200,
+        "height": 648
+      },
+      {
+        "src": "creative/marketing-events/coursework-pool.webp",
+        "alt": "Social media post concept featuring sparkling wine beside a pool.",
+        "caption": "Marketing studies · content project",
+        "width": 960,
+        "height": 1200
+      },
+      {
+        "src": "creative/marketing-events/coursework-glasses.webp",
+        "alt": "Social media post concept showing two raised glasses outdoors.",
+        "caption": "Marketing studies · content project",
+        "width": 960,
+        "height": 1200
+      }
+    ]
   }
 ]
