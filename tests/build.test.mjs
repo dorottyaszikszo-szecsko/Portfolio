@@ -4,10 +4,10 @@ import {readFile,access} from 'node:fs/promises';
 const collections=JSON.parse(await readFile('src/collections.json','utf8'));
 const routes=['','about/','experience/','work/','work/mealthinker/','work/bachelor-thesis/','contact/','creative/',...collections.map(c=>'creative/'+c.id+'/')];
 const base=new URL('https://example.test/portfolio/');
-for(const route of routes)test((route||'home')+' prerenders and resolves internal links',async()=>{
+for(const locale of ['en','fi','hu'])for(const page of routes){const route=(locale==='en'?'':locale+'/')+page;test((route||'home')+' prerenders and resolves internal links',async()=>{
  const html=await readFile('dist/'+route+'index.html','utf8');
  assert.match(html,/<h1[ >]/);
- assert.match(html,/<html lang="en"/);
+ assert.ok(html.includes('<html lang="'+locale+'"'));
  assert.match(html,/href="#main"/);
  for(const [,value] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
   const url=new URL(value,new URL(route,base));
@@ -18,7 +18,7 @@ for(const route of routes)test((route||'home')+' prerenders and resolves interna
   await access(file);
   if(url.hash){const target=await readFile(file,'utf8');assert.ok(target.includes('id="'+decodeURIComponent(url.hash.slice(1))+'"'),value+' has missing target');}
  }
-});
+});}
 test('MealThinker independently credits persona and coordination, and shows selected credited team screenshots',async()=>{
  const html=await readFile('dist/work/mealthinker/index.html','utf8');
  for(const phrase of ['informal project management role','facilitated team meetings','both mid-progress reports and the final report','developed collaboratively by Team SHARK','Meet Mikko, 28.','The prototype in action.','What I learned'])assert.ok(html.includes(phrase));
@@ -58,4 +58,22 @@ test('all creative libraries work before and after original assets are added',as
 test('legacy links remain accessible and there is a useful 404',async()=>{
  for(const page of ['about','experience','work','contact','creative','everyday-moments','bookstagram','made-by-me'])assert.match(await readFile('dist/'+page+'.html','utf8'),/<h1[ >]/);
  assert.match(await readFile('dist/404.html','utf8'),/Page not found/);
+});
+
+test('localized routes translate content, preserve the current page and keep the original prototype private',async()=>{
+ const expectations={fi:['Tutustu Mikkoon, 28 v.','Prototyyppi käytännössä.','Minun tekemääni'],hu:['Ismerd meg a 28 éves Mikkót.','A prototípus működés közben.','Saját alkotásaim']};
+ for(const locale of ['fi','hu']){
+  const meal=await readFile('dist/'+locale+'/work/mealthinker/index.html','utf8');
+  for(const phrase of expectations[locale].slice(0,2))assert.ok(meal.includes(phrase));
+  assert.doesNotMatch(meal,/<iframe\b|figma\.com/);
+  assert.match(meal,new RegExp('href="/portfolio/'+locale+'/work/"'));
+  for(const lang of ['en','fi','hu']){
+   const prefix=lang==='en'?'':lang+'/';
+   assert.ok(meal.includes('href="/portfolio/'+prefix+'work/mealthinker/"'));
+   assert.ok(meal.includes('hreflang="'+lang+'"'));
+  }
+  const gallery=await readFile('dist/'+locale+'/creative/made-by-me/index.html','utf8');
+  assert.ok(gallery.includes(expectations[locale][2]));
+  assert.match(gallery,/<img[^>]+alt="[^"]+"/);
+ }
 });
